@@ -44,10 +44,25 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:var(--paper)}
 .photo.round{border-radius:50%;padding:12px}.photo.round .in{border-radius:50%}
 .pcard{box-shadow:0 2px 0 rgba(20,20,20,.08),0 16px 28px rgba(60,40,20,.2)}
 
+/* ---- real footage on paper (K.footage): same white-border language as the presenter ---- */
+.ftg{box-shadow:0 2px 0 rgba(20,20,20,.08),0 16px 28px rgba(60,40,20,.22)}
+.ftg .in{position:relative;width:100%;height:100%;overflow:hidden;background:#ddd}
+.ftg img,.ftg video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ftg.photo{background:#fff;padding:14px 14px 54px}
+.ftg.photo .note{position:absolute;left:18px;right:18px;bottom:12px;font:500 24px/1.2 MiSans;color:rgba(20,20,20,.62);white-space:nowrap;overflow:hidden}
+.ftg.cut{clip-path:polygon(0 2%,6% 0,14% 1.5%,23% 0,33% 2%,44% .5%,55% 2%,66% 0,77% 1.8%,88% .3%,100% 1.5%,99% 98%,90% 100%,79% 98.4%,68% 100%,57% 98%,46% 99.6%,35% 98%,24% 100%,13% 98.5%,3% 100%)}
+.ftg.cut .note,.ftg.page .note{display:none}
+.ftg.page{background:#f7f1e3;padding:22px}.ftg.page .in{background:transparent}
+.fmark{position:absolute;overflow:visible;pointer-events:none}
+.fmark path{fill:none;stroke:var(--acc);stroke-width:6;stroke-linecap:round;stroke-dasharray:1 1}
+
 /* ---- the orange square character ---- */
 .actorIn{position:absolute;inset:0;background:var(--acc);border-radius:6px;box-shadow:inset 0 -8px 0 rgba(0,0,0,.12)}
 .actorIn .eye{position:absolute;top:24px;width:10px;height:14px;background:#141414;border-radius:5px}
 .actorIn .eye.l{left:22px}.actorIn .eye.r{left:42px}
+.actorIn .hand{position:absolute;top:30px;width:28px;height:18px;background:var(--acc);border:3px solid #141414;border-radius:9px}
+.actorIn .hand.l{left:-24px;transform-origin:100% 50%}.actorIn .hand.r{right:-24px;transform-origin:0 50%}
+.bit{background:#fbf9f4;border:2px solid rgba(20,20,20,.55);border-radius:2px}
 
 /* ---- words on paper ---- */
 .word{font:700 150px/1 MiSans;white-space:nowrap;display:flex;align-items:flex-end;justify-content:center;letter-spacing:.02em}
@@ -65,7 +80,28 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:var(--paper)}
 #tag{left:64px;top:44px;font:700 22px MiSans;letter-spacing:.12em;display:flex;align-items:center;gap:12px}
 #tag i{width:26px;height:3px;background:var(--ink);display:block}
 #caps{left:0;top:0;width:1920px;height:1080px;pointer-events:none}
-.cap{position:absolute;left:50%;top:978px;transform:translateX(-50%);padding:10px 26px 12px;background:var(--card);font:600 38px MiSans;white-space:nowrap;border-radius:3px;
- filter:drop-shadow(0 2px 0 rgba(20,20,20,.08)) drop-shadow(0 14px 18px rgba(60,40,20,.18))}
+/* 字幕：黑线描边的纸条，压在一层错开的纸上，左上角贴一截橙色纸胶带 */
+.cap{position:absolute;left:50%;top:956px;transform:translateX(-50%);padding:12px 34px 14px;background:var(--card);font:600 50px/1.15 MiSans;letter-spacing:.03em;white-space:nowrap;
+ border:3px solid var(--ink);border-radius:4px;isolation:isolate;box-shadow:7px 7px 0 -3px #e4dccb,7px 7px 0 0 var(--ink),0 14px 24px rgba(60,40,20,.16)}
+.cap::before{content:"";position:absolute;left:-18px;top:-13px;width:64px;height:24px;background:rgba(232,67,15,.82);transform:rotate(-14deg);
+ clip-path:polygon(0 8%,6% 0,12% 10%,18% 0,24% 8%,100% 0,100% 100%,94% 92%,88% 100%,82% 90%,76% 100%,0 100%)}
 .cap .c{color:var(--mute)}
 #fade{position:absolute;inset:0;background:var(--paper);opacity:0;z-index:20}
+
+/* ---- the paper doll (K.doll) ---- */
+.doll .dIn{position:absolute;inset:0}
+.doll .torso{position:absolute;left:32px;bottom:58px;width:56px;height:72px;background:var(--acc);border:4px solid #141414;border-radius:18px 18px 10px 10px;box-shadow:inset -6px -6px 0 rgba(0,0,0,.1)}
+.doll .head{position:absolute;left:27px;bottom:124px;width:66px;height:66px;border-radius:50%;background:var(--acc);border:4px solid #141414;box-shadow:inset -6px -6px 0 rgba(0,0,0,.1)}
+.doll .head .eye{position:absolute;top:22px;width:9px;height:13px;background:#141414;border-radius:5px}
+.doll .head .eye.l{left:16px}.doll .head .eye.r{left:35px}
+.doll .head .mouth{position:absolute;left:21px;top:39px;width:16px;height:7px;border-bottom:3px solid #141414;border-radius:0 0 9px 9px}
+.doll .leg{position:absolute;bottom:0;width:19px;height:66px;background:var(--acc);border:4px solid #141414;border-radius:9px;transform-origin:50% 7px}
+.doll .leg.l{left:37px}.doll .leg.r{left:64px}
+.doll .arm{position:absolute;bottom:64px;width:17px;height:62px;background:var(--acc);border:4px solid #141414;border-radius:9px;transform-origin:50% 7px}
+.doll .arm.l{left:19px}.doll .arm.r{left:84px}
+/* 素材亮相（K.hero / K.stamp） */
+.hsh{background:radial-gradient(ellipse at 50% 50%,rgba(60,40,20,.55),rgba(60,40,20,.25) 55%,rgba(60,40,20,0) 75%);border-radius:12px}
+.hring{border:5px solid rgba(20,20,20,.5);border-radius:8px}
+.hshine{position:absolute;top:-25%;bottom:-25%;width:38%;left:-60%;transform:skewX(-18deg);background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,255,.7) 50%,rgba(255,255,255,0));pointer-events:none}
+.htitle{background:#fbf9f4;border:6px solid var(--acc);color:#141414;font:700 50px/1.1 MiSans;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 0 rgba(20,20,20,.08),0 12px 22px rgba(60,40,20,.18)}
+.htitle.v{writing-mode:vertical-rl;letter-spacing:.08em}

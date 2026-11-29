@@ -7,6 +7,7 @@
 产物（<本期目录> 里）：
   index.html            模板（片长、标题已填好）
   action-table.md       逐句动作表（空表，先填它）
+  素材来源.md / assets/footage/   真素材和它们的出处（references/footage.md）
   assets/talk.mp4       口播画面（无声，结尾定格 --hold 秒，给照片/贴纸用）
   assets/voice.wav      口播人声（48 kHz，结尾补静音到片长）
   assets/music.wav      配乐：默认「若如初见」（DEFAULT_MUSIC），用户指定了就用 --music。
@@ -49,6 +50,11 @@ if os.path.exists(os.path.join(out, "index.html")):
     sys.exit(f"{out} 里已经有 index.html，不覆盖。换个目录或先挪走。")
 shutil.copytree(TEMPLATE, out, dirs_exist_ok=True)
 os.makedirs(os.path.join(out, "data"), exist_ok=True)
+os.makedirs(os.path.join(out, "assets", "footage"), exist_ok=True)
+src_md = os.path.join(out, "素材来源.md")
+if not os.path.exists(src_md):
+    with open(src_md, "w", encoding="utf-8") as f:
+        f.write("# 素材来源\n\n| 文件 | 是什么 | 出处 | 授权 | 用在哪一行 |\n|---|---|---|---|---|\n")
 
 ff("-ss", str(o.t0), "-t", str(cut), "-i", o.video, "-vf", f"tpad=stop_mode=clone:stop_duration={o.hold}",
    "-an", "-c:v", "libx264", "-crf", "16", "-pix_fmt", "yuv420p", os.path.join(out, "assets", "talk.mp4"))
