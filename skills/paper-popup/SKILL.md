@@ -26,11 +26,12 @@ description: 纸面立体书（2D + 2.5D）横屏口播动画：米白纸面当�
 1. **确认范围**：哪条口播、从几秒到几秒、逐字稿（没有就先用识别结果让用户确认）。片子长时，先做开头 15–20 秒当样（就是成片质量），用户认了再铺全片。
 2. **建一期**：`scripts/new_episode.py`（拷模板、截口播画面和人声、配乐、填片长）。见 `references/pipeline.md`。
 3. **出逐字时间**：`scripts/make_caps.py` → `data/caps.js`。对上率低于八成先改稿子。
-4. **写逐句动作表**：`action-table.md`（新建时已拷进本期目录）。先读口播（主旨、开头 2 秒、最重的一刻），定贯穿的对象，再逐句写比喻从哪长出来、变化、看懂的那一刻、交给下句、镜头。自查过了，**冷读测试**（派一个没参与的 agent 只看"发生什么变化"），改完才写代码。写法：`references/action-table.md`。
+4. **写逐句动作表**：`action-table.md`（新建时已拷进本期目录）。先读口播（主旨、开头 2 秒、最重的一刻），**主角先出两三个方案给用户挑**（默认推荐纸片小人 `K.doll`），定贯穿的对象（母题留到该出场的地方，不每句都用它），再逐句写比喻从哪长出来、变化、看懂的那一刻、证据（哪里用真素材）、交给下句、镜头。每行写上"钩子"（哪里意外、扎心、好笑）。自查过了，**冷读测试**（派一个没参与的 agent 只看"发生什么变化"，问看不看得懂，也问勾不勾人），改完才写代码。写法：`references/action-table.md`。
+   - 表里要用真素材的行，写代码前把素材找齐，放 `assets/footage/`，出处和授权记进 `素材来源.md`（`references/footage.md`）；找不到合适的，告诉用户，或请他自己拍。
    - 用户要先看方向时，把动作表给他看；他说"直接做"就自己判断，接着做，交片时附上动作表和冷读结论。
 5. **写场景**：在 `index.html` 里照动作表一行一行实现，每段注释写行号（`// A2·3`）。时刻一律用 `K.word("c02","早")`，不手填秒数。舞台、镜头、动作的 API：`references/stage.md`；动作手感、运镜和转场：`references/motion.md`；画风和字幕：`references/style.md`。
 6. **看帧**：`npx hyperframes snapshot --at …`，每行至少一帧、2D/2.5D 切换前后各一帧，自己逐张看，修完再给用户看。用户说"不用出成片"时到这一步为止，把抽帧拼图发给他。
-7. **出片**：`render --fps 30`，再 `scripts/master.py` 做响度。
+7. **出片并按原速看**：`render --fps 30`，再 `scripts/master.py` 做响度。交之前按原速从头看一遍（截帧看不出生不生动），死帧、表演不够的地方改了再出。
 8. **交之前自评**：按第一次刷到的观众看一遍，按五条宗旨写最差的三处、预测用户会怎么说；成片再派一轮独立审片（`references/review.md`）。发文件，说清楚哪些只看了抽帧、没完整看过听过。
 9. **复盘**：用户的意见照抄进本期 `复盘.md`，挖到哪一步出的问题；要改 skill 的列成方案，用户点头才改。
 
@@ -43,10 +44,13 @@ description: 纸面立体书（2D + 2.5D）横屏口播动画：米白纸面当�
 - **丰富但视线不乱**：随便截一帧都像一页做得用心的立体书；观众始终知道这一刻该看哪，陪衬的层淡一点、小一点。
 - **字是画面的一部分**：画面上的字长在纸上的东西上，跟着东西一起动。字多字少看这一句需要什么；不做整句上屏、PPT 式的标题加列表。
 - **比喻看得懂**：抽象的话变成纸上看得见的东西和变化，最好从画面里已有的东西长出来；同一个东西贯穿下去，比一句换一个图标好懂。
+- **比喻勾人**（你定的）：看得懂之外，要有意外、有后果、落到"你"身上、会升级；摆一个东西贴个字牌不算（`references/action-table.md`"看得懂还不够，要勾人"）。
 - **有纵深、有变化**：2D（正俯视，像海报）和 2.5D（立起来的场景）交替用，切换本身就是转折。用多少、什么时候切，看内容。
 - **动起来舒服**：有轻重、有快慢、有呼吸；该同时动的同时动，该让视线跟着一样东西的就让开（`references/motion.md`）。
+- **生动，两拍之间也活着**（你定的）：不是只在重音上动；"你"一直在演，场景一直有小动静（`references/motion.md`"两拍之间也活着"）。
+- **点名的真东西给看真的**：书、人、发明、公司、原话，用真素材（实物照片、历史图、网页截图、书页）做成纸面上的照片卡、剪报、书页，和动画接上；比喻继续用纸片演（`references/footage.md`）。
 - **声音像这个世界发出的**：按 `references/sound.md` 的步骤搭。
-- **主持人（你定过的）**：不抠像，只用带框的原片（照片 / 圆贴纸）；框要稳，不花哨地移动，少进 3D 场景（`references/style.md`）。
+- **主持人（你定过的）**：不抠像，只用带框的原片；框要稳，不花哨地移动，少进 3D 场景；出镜方式换着用（大框、分屏、小照片、圆贴纸），不全程一个小框（`references/style.md`）。
 
 ## 做法上
 
@@ -59,12 +63,14 @@ description: 纸面立体书（2D + 2.5D）横屏口播动画：米白纸面当�
 - 有 3D 子元素的容器上不加 filter / 半透明，会被拍扁成平面。
 - 音频要写在页面里、带 id（`scripts/bake_sfx.mjs` 自动处理），脚本插进去的没声音。
 - 字幕行尾的标点由 `K.captions` 自动去掉。
+- `snapshot` / `render` 在某些目录下会打印完 "Capturing…" 或 "Browser: cache" 就静默退出、不出图（遇到过 `D:\antigravity项目\口播\11月29日`）。页面本身没错时，把这一期挪到能正常出图的目录（如 `D:\claude项目\口播\<期名>`）再跑。
+- `render` 卡在 "Waiting for another hyperframes process to finish installing chrome-headless-shell" 不动：npx 拉了新版 hyperframes，要下新浏览器、下载卡死后留下锁。先结束残留的 hyperframes node 进程，删 `~/.cache/hyperframes/.chrome.install.lock` 和 `.chrome-staging-*`，再用 `HYPERFRAMES_BROWSER_PATH=<~/.cache/hyperframes/chrome/chrome-headless-shell/…/chrome-headless-shell.exe>` 指向已有的浏览器跑。渲染超过 5 分钟没有进度就该查，不干等。
 
 ## 文件
 
 | 位置 | 内容 |
 |---|---|
-| `template/` | 新一期的骨架：`index.html`（占位）、`lib/stage3d.js`（3D 镜头）、`lib/kit.js`（翻起、倒下、角色、字幕）、`lib/paper.css`（纸面材质）、纸纹、音效、字体 |
+| `template/` | 新一期的骨架：`index.html`（占位）、`lib/stage3d.js`（3D 镜头）、`lib/kit.js`（翻起、倒下、角色、素材卡、字幕）、`lib/paper.css`（纸面材质）、纸纹、音效、字体 |
 | `scripts/new_episode.py` | 建一期 |
 | `scripts/make_caps.py` | 口播 → 逐字时间字幕（faster-whisper + 按稿对齐） |
 | `scripts/bake_sfx.mjs` | 把 `data/sfx_cues.js` 里的音效写进页面 |
@@ -73,6 +79,7 @@ description: 纸面立体书（2D + 2.5D）横屏口播动画：米白纸面当�
 | `references/stage.md` | 世界坐标、摆放函数、动作、镜头、已知坑 |
 | `references/motion.md` | 动画好看、曲线怎么选、运镜和转场的目标与接法、声音对齐 |
 | `references/style.md` | 颜色、字体、字幕规矩、主持人出镜 |
+| `references/footage.md` | 真素材：什么时候用、怎么放进纸面、去哪找、怎么记出处 |
 | `references/sound.md` | 声音设计的方法（七步）和素材网站 |
 | `references/review.md` | 自评、独立审片的问法、复盘 |
 | `references/pipeline.md` | 命令一步步 |

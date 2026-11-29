@@ -33,7 +33,7 @@ python $SKILL\scripts\make_caps.py --video D:\...\1.mp4 --script ep03\script.txt
 在 `data/sfx_cues.js` 里写每一声（声音、时刻、音量），时刻用 `W("c02","早")` 加上动作到位的偏移。写完：
 
 ```powershell
-node $SKILL\scriptsake_sfx.mjs ep03\index.html ep03\data\caps.js ep03\data\sfx_cues.js
+node $SKILL\scripts\bake_sfx.mjs ep03\index.html ep03\data\caps.js ep03\data\sfx_cues.js
 ```
 
 它把 `<audio>` 写进页面（HyperFrames 只认写在页面里、带 id 的音频），并提示挨得太近的两声。改了字幕或音效就再跑一次。
@@ -44,7 +44,7 @@ node $SKILL\scriptsake_sfx.mjs ep03\index.html ep03\data\caps.js ep03\data\sfx_
 cd ep03; npx --yes hyperframes@0.9.6 snapshot --at 0.5,1.9,3.2,...
 ```
 
-产物在 `.hyperframes\artifacts\snapshots\<id>\contact-sheet-*.jpg`。每行动作表至少一帧；切换 2D/2.5D 的前后各一帧。逐张看：字有没有被挡、东西有没有露在画外、平铺的字是不是反的。
+产物在 `.hyperframes\artifacts\snapshots\<id>\contact-sheet-*.jpg`。每行动作表至少一帧；切换 2D/2.5D 的前后各一帧。逐张看：字有没有被挡、东西有没有露在画外、平铺的字是不是反的、**他的整颗头在不在照片 / 圆贴纸里、头顶有没有留白、脸是不是居中**（每个出镜框、每段出镜都看一帧；圆贴纸最容易偏）、**有没有穿模**（两个立着的东西在同一个深度互相穿过去：角色之间、角色和东西之间要拉开站位或前后深度）。
 
 ## 6. 出片
 

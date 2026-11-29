@@ -33,7 +33,13 @@
 | `K.printFlat(el, t)` | 印在纸面上、从上往下读得正 | 2D 段里的字 |
 | `K.standUp(el, t)` | 从印着翻成立着 | 2D → 2.5D 的切换 |
 | `K.fadeIn(el, t)` | 淡入 | 影子、平铺件 |
-| `K.actor(el, inner, shadow, x, z)` | 角色，返回 `{at, hop, squash}` | `hop(t, X, Z, 抬多高, 用时, 落点高度)` |
+| `K.actor(el, inner, shadow, x, z)` | 角色，返回 `{at, hop, squash, …}` | `hop(t, X, Z, 抬多高, 用时, 落点高度)`；表演：`idle(t0,t1)` 呼吸眨眼、`look(t,dx,dy)`、`crouch` 预备、`startle` 吓一跳、`tremble` 发抖、`sag`/`perk` 泄气/振作、`handsOut`/`handsIn`/`wave` 纸片小手 |
+| `K.doll(x, z, {scale, view})` | 纸片小人（默认的"你"），立着的和平躺的两份同步动作 | `go(t,X,Z,用时,{lift})` 走跑跳；`pose(t,{armL,armR,legL,legR,lean,head})`（手臂 0 = 垂下，左臂 +90 指向左、右臂 -90 指向右）；`reach / hug / cover / crouch / startle / tremble / sag / perk / idle / look / blink / mouth`；`view(t,"flat"\|"stand")` 俯视和立体之间换 |
+| `K.sway(el, t0, t1, 属性, 幅度)` | 来回轻晃 | 门、挂牌、纸角：两拍之间的小动静 |
+| `K.debris(x, z, t, 数量)` | 扬起一撮纸屑 | 撞上、撕开、倒下 |
+| `K.footage(src, x, z, w, h, {view, kind, note, rot})` | 真素材卡：photo 白边照片 / cut 剪报截图 / page 书页；立着或平铺 | 点名的真东西 |
+| `K.lay(el, t)` / `K.mark(el, t, {x,y,w,h,shape})` | 平铺素材落到纸面 / 橙笔圈出或划线 | 读原文、看重点 |
+| `K.hero(el, t, {x,z,w,h,from,d})` / `K.stamp(el, t)` | 素材亮相：从高处砸下（影子、冲击框、纸屑、扫光）/ 像盖章一样拍下（标题牌 `.htitle`、竖排 `.htitle.v`） | 点名的真东西第一次出场；配镜头 shake |
 | `K.presenterIn / Out(el, t)` | 主持人照片 / 圆贴纸轻轻淡入淡出（屏幕层） | 他出现、离开 |
 | `K.bgBlock / K.bgCard` | 背景的纸盒、纸卡（浅、细线、低对比） | 每一镜的背景层 |
 | `K.fgCard / K.fgFlat(…, lift)` | 前景的纸片（暗、虚）；`lift` 让它悬在纸面上方 | 每一镜的前景层；俯视时用悬空的 |
