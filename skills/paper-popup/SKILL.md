@@ -72,10 +72,11 @@ description: 纸面立体书（2D + 2.5D）横屏口播动画：米白纸面当�
 
 | 位置 | 内容 |
 |---|---|
-| `template/` | 新一期的骨架：`index.html`（占位）、`lib/stage3d.js`（3D 镜头）、`lib/kit.js`（翻起、倒下、角色、素材卡、字幕）、`lib/paper.css`（纸面材质）、纸纹、音效、字体 |
+| `template/` | 新一期的骨架：`index.html`（占位）、`lib/stage3d.js`（3D 镜头）、`lib/kit.js`（翻起、倒下、角色、素材卡、字幕）、`lib/paper.css`（纸面材质）、纸纹、音效、字体、`assets/hands/`（他的手：原图、生成图、抠好的图） |
 | `scripts/new_episode.py` | 建一期 |
 | `scripts/make_caps.py` | 口播 → 逐字时间字幕（faster-whisper + 按稿对齐） |
 | `scripts/bake_sfx.mjs` | 把 `data/sfx_cues.js` 里的音效写进页面 |
+| `scripts/matte.py` | 抠图：纯色底 → 透明 PNG（手、实物） |
 | `scripts/master.py` | 母带：-15.5 LUFS，真峰值 -1.2 dBTP（移植自 adu-motion-video，MIT） |
 | `references/action-table.md` | 逐句动作表：读口播、贯穿对象、比喻从纸上长出来、栏目、2D/2.5D、节奏、自查、冷读测试 |
 | `references/stage.md` | 世界坐标、摆放函数、动作、镜头、已知坑 |
