@@ -1,0 +1,296 @@
+[
+ {
+  "label": "M001",
+  "id": "mine-m001",
+  "title": "素材 3D 环舞：一圈素材绕中心循环舞动，透视加景深",
+  "action": "多张图片或视频卡在三维空间里绕中心转圈、上下错层起伏轻摆；近大远小、按远近前后遮挡，离焦越远越虚，远处融进背景，地面有接触阴影；中心可放标题，卡片从它前后绕过；焦点可移（移焦）；一圈首尾无缝循环",
+  "category": "自建组件",
+  "scenario": "自建组件",
+  "useIds": [
+   "images",
+   "video-entry"
+  ],
+  "conceptIds": [
+   "media",
+   "cards",
+   "focus"
+  ],
+  "sceneTypes": [
+   "image-comparison",
+   "summary"
+  ],
+  "tags": [
+   "自建",
+   "3D",
+   "三维",
+   "景深",
+   "透视",
+   "环绕",
+   "旋转",
+   "循环",
+   "素材墙",
+   "图片墙",
+   "移焦",
+   "空间",
+   "舞动",
+   "漂浮"
+  ],
+  "inputObjects": [
+   "素材卡",
+   "图片",
+   "视频",
+   "中心标题"
+  ],
+  "searchText": "M001 素材 3D 环舞：一圈素材绕中心循环舞动，透视加景深 多张图片或视频卡在三维空间里绕中心转圈、上下错层起伏轻摆；近大远小、按远近前后遮挡，离焦越远越虚，远处融进背景，地面有接触阴影；中心可放标题，卡片从它前后绕过；焦点可移（移焦）；一圈首尾无缝循环 3D 三维 景深 透视 环绕 旋转 循环 素材墙 图片墙 移焦 空间 舞动 漂浮 素材卡 图片 视频 中心标题 <Orbit3D items={[{src:'media/a.jpg',aspect:1.5},{src:'media/b.mp4',video:true}]} center={<标题/>} focus={0} />；参数 loop 一圈秒数、radius 环半径、tilt 俯视角、dance 舞动幅度、aperture 虚化强度、focus 焦点(-1 后/0 中心/1 前，可随时间变)、dark 深底、inAt 入场时刻",
+  "sourceId": "mine",
+  "collectionId": "mine",
+  "access": "mine",
+  "seconds": 12.0,
+  "reuse": "自建组件 · 参数化，直接调用",
+  "limitations": [],
+  "adaptation": "<Orbit3D items={[{src:'media/a.jpg',aspect:1.5},{src:'media/b.mp4',video:true}]} center={<标题/>} focus={0} />；参数 loop 一圈秒数、radius 环半径、tilt 俯视角、dance 舞动幅度、aperture 虚化强度、focus 焦点(-1 后/0 中心/1 前，可随时间变)、dark 深底、inAt 入场时刻",
+  "archived": false,
+  "replacedBy": "",
+  "project": "mine/src/M001",
+  "files": [
+   "mine/src/M001/Orbit3D.tsx"
+  ],
+  "preview": "previews/M001.jpg"
+ },
+ {
+  "label": "M002",
+  "id": "mine-m002",
+  "title": "螺旋时间线：素材沿上升螺旋排开，相机绕着转着升，逐张停到面前",
+  "action": "素材卡沿一条上升的螺旋排开，螺旋上一串小点连成线、走过的点亮紫；相机绕螺旋边转边升，逐张停到当前卡面前（当前卡最大最清晰），前一张落到左下虚掉，后面的沿螺旋往右上远处退；真透视、景深、雾化",
+  "category": "自建组件",
+  "scenario": "自建组件",
+  "useIds": [
+   "explain",
+   "images"
+  ],
+  "conceptIds": [
+   "process",
+   "media",
+   "cards",
+   "focus"
+  ],
+  "sceneTypes": [
+   "relationship",
+   "summary"
+  ],
+  "tags": [
+   "自建",
+   "3D",
+   "三维",
+   "螺旋",
+   "时间线",
+   "年份",
+   "历史",
+   "沿革",
+   "一步步",
+   "上升",
+   "景深",
+   "透视",
+   "纵深"
+  ],
+  "inputObjects": [
+   "素材卡",
+   "年份胶囊",
+   "螺旋点线"
+  ],
+  "searchText": "M002 螺旋时间线：素材沿上升螺旋排开，相机绕着转着升，逐张停到面前 素材卡沿一条上升的螺旋排开，螺旋上一串小点连成线、走过的点亮紫；相机绕螺旋边转边升，逐张停到当前卡面前（当前卡最大最清晰），前一张落到左下虚掉，后面的沿螺旋往右上远处退；真透视、景深、雾化 3D 三维 螺旋 时间线 年份 历史 沿革 一步步 上升 景深 透视 纵深 素材卡 年份胶囊 螺旋点线 <Helix3D items={[{src:'media/a.jpg',label:'2019 年'},…]} at={[cue('S03',0),cue('S03',1),…]} />；at 每张到面前的时刻（不给就每 step 秒一张），move 移动秒数，radius/rise/turn 螺旋形状，dark 深底",
+  "sourceId": "mine",
+  "collectionId": "mine",
+  "access": "mine",
+  "seconds": 14.0,
+  "reuse": "自建组件 · 参数化，直接调用",
+  "limitations": [],
+  "adaptation": "<Helix3D items={[{src:'media/a.jpg',label:'2019 年'},…]} at={[cue('S03',0),cue('S03',1),…]} />；at 每张到面前的时刻（不给就每 step 秒一张），move 移动秒数，radius/rise/turn 螺旋形状，dark 深底",
+  "archived": false,
+  "replacedBy": "",
+  "project": "mine/src/M002",
+  "files": [
+   "mine/src/M002/Helix3D.tsx",
+   "mine/src/M002/space3d.tsx"
+  ],
+  "preview": "previews/M002.jpg"
+ },
+ {
+  "label": "M003",
+  "id": "mine-m003",
+  "title": "层层推进：素材沿纵深左右错落，相机向前推，逐张停到面前",
+  "action": "素材卡沿纵深一张张排开、左右错落，地面有透视网格和接触阴影；相机向前推，逐张停到面前（停住时仍缓缓前移），经过的卡从镜头边擦过去虚掉；焦点从当前卡拉到下一张（移焦）",
+  "category": "自建组件",
+  "scenario": "自建组件",
+  "useIds": [
+   "explain",
+   "images"
+  ],
+  "conceptIds": [
+   "process",
+   "media",
+   "cards",
+   "focus"
+  ],
+  "sceneTypes": [
+   "relationship",
+   "summary"
+  ],
+  "tags": [
+   "自建",
+   "3D",
+   "三维",
+   "纵深",
+   "推进",
+   "穿梭",
+   "层层深入",
+   "一步步",
+   "步骤",
+   "隧道",
+   "网格",
+   "地面",
+   "景深",
+   "透视"
+  ],
+  "inputObjects": [
+   "素材卡",
+   "步骤胶囊",
+   "地面网格"
+  ],
+  "searchText": "M003 层层推进：素材沿纵深左右错落，相机向前推，逐张停到面前 素材卡沿纵深一张张排开、左右错落，地面有透视网格和接触阴影；相机向前推，逐张停到面前（停住时仍缓缓前移），经过的卡从镜头边擦过去虚掉；焦点从当前卡拉到下一张（移焦） 3D 三维 纵深 推进 穿梭 层层深入 一步步 步骤 隧道 网格 地面 景深 透视 素材卡 步骤胶囊 地面网格 <DepthPush items={[{src:'media/a.jpg',label:'定位瓶颈'},…]} at={[…每张到面前的时刻]} />；gap 纵深间距，side 左右错开，grid 地面网格，dark 深底",
+  "sourceId": "mine",
+  "collectionId": "mine",
+  "access": "mine",
+  "seconds": 11.0,
+  "reuse": "自建组件 · 参数化，直接调用",
+  "limitations": [],
+  "adaptation": "<DepthPush items={[{src:'media/a.jpg',label:'定位瓶颈'},…]} at={[…每张到面前的时刻]} />；gap 纵深间距，side 左右错开，grid 地面网格，dark 深底",
+  "archived": false,
+  "replacedBy": "",
+  "project": "mine/src/M003",
+  "files": [
+   "mine/src/M003/DepthPush.tsx",
+   "mine/src/M003/space3d.tsx"
+  ],
+  "preview": "previews/M003.jpg"
+ },
+ {
+  "label": "M004",
+  "id": "mine-m004",
+  "title": "平面挑一张：海量素材平铺在地面，相机掠过，其中一张立起来推到面前",
+  "action": "一大片素材卡平铺在地面上一直延伸到远处，轻轻起伏；相机低角度从上面滑过；到 pickAt 时其中一张从平面里立起、转向镜头、升到半空，加紫框和胶囊字，相机推过去，其余压暗虚掉",
+  "category": "自建组件",
+  "scenario": "自建组件",
+  "useIds": [
+   "images",
+   "explain"
+  ],
+  "conceptIds": [
+   "media",
+   "cards",
+   "focus"
+  ],
+  "sceneTypes": [
+   "image-comparison",
+   "relationship"
+  ],
+  "tags": [
+   "自建",
+   "3D",
+   "三维",
+   "地面",
+   "平铺",
+   "海量",
+   "素材墙",
+   "挑选",
+   "选中",
+   "立起",
+   "翻起",
+   "脱颖而出",
+   "景深",
+   "透视"
+  ],
+  "inputObjects": [
+   "素材卡",
+   "地面",
+   "选中卡",
+   "紫框",
+   "胶囊字"
+  ],
+  "searchText": "M004 平面挑一张：海量素材平铺在地面，相机掠过，其中一张立起来推到面前 一大片素材卡平铺在地面上一直延伸到远处，轻轻起伏；相机低角度从上面滑过；到 pickAt 时其中一张从平面里立起、转向镜头、升到半空，加紫框和胶囊字，相机推过去，其余压暗虚掉 3D 三维 地面 平铺 海量 素材墙 挑选 选中 立起 翻起 脱颖而出 景深 透视 素材卡 地面 选中卡 紫框 胶囊字 <PlanePick items={[…]} pick={3} pickAt={cue('S05',1)} pickLabel='就是这一张' />；cols/rows 平面多少张（素材不够循环用），dark 深底",
+  "sourceId": "mine",
+  "collectionId": "mine",
+  "access": "mine",
+  "seconds": 8.0,
+  "reuse": "自建组件 · 参数化，直接调用",
+  "limitations": [],
+  "adaptation": "<PlanePick items={[…]} pick={3} pickAt={cue('S05',1)} pickLabel='就是这一张' />；cols/rows 平面多少张（素材不够循环用），dark 深底",
+  "archived": false,
+  "replacedBy": "",
+  "project": "mine/src/M004",
+  "files": [
+   "mine/src/M004/PlanePick.tsx",
+   "mine/src/M004/space3d.tsx"
+  ],
+  "preview": "previews/M004.jpg"
+ },
+ {
+  "label": "M005",
+  "id": "mine-m005",
+  "title": "素材球：一圈卡片贴在自转的球面上，中心放标题，可冲进球里",
+  "action": "素材卡均匀贴在球面上，从中心炸开成球后整球自转、相机缓缓绕；前半球清晰，后半球透过空隙看得见、虚掉；中心可放标题，卡片从它前后转过；diveAt 时相机冲进球里，卡片从镜头四周掠过（出场或转场）",
+  "category": "自建组件",
+  "scenario": "自建组件",
+  "useIds": [
+   "images",
+   "video-entry"
+  ],
+  "conceptIds": [
+   "media",
+   "cards",
+   "summary"
+  ],
+  "sceneTypes": [
+   "summary",
+   "image-comparison"
+  ],
+  "tags": [
+   "自建",
+   "3D",
+   "三维",
+   "球",
+   "球面",
+   "全景",
+   "生态",
+   "方方面面",
+   "全都在这里",
+   "自转",
+   "冲进",
+   "穿越",
+   "转场",
+   "景深",
+   "透视"
+  ],
+  "inputObjects": [
+   "素材卡",
+   "球面",
+   "中心标题"
+  ],
+  "searchText": "M005 素材球：一圈卡片贴在自转的球面上，中心放标题，可冲进球里 素材卡均匀贴在球面上，从中心炸开成球后整球自转、相机缓缓绕；前半球清晰，后半球透过空隙看得见、虚掉；中心可放标题，卡片从它前后转过；diveAt 时相机冲进球里，卡片从镜头四周掠过（出场或转场） 3D 三维 球 球面 全景 生态 方方面面 全都在这里 自转 冲进 穿越 转场 景深 透视 素材卡 球面 中心标题 <Sphere3D items={[…]} center={<标题/>} diveAt={cue('S08',2)} />；count 球面张数，radius 半径，spin 自转一圈秒数，inAt 入场，dark 深底",
+  "sourceId": "mine",
+  "collectionId": "mine",
+  "access": "mine",
+  "seconds": 12.0,
+  "reuse": "自建组件 · 参数化，直接调用",
+  "limitations": [],
+  "adaptation": "<Sphere3D items={[…]} center={<标题/>} diveAt={cue('S08',2)} />；count 球面张数，radius 半径，spin 自转一圈秒数，inAt 入场，dark 深底",
+  "archived": false,
+  "replacedBy": "",
+  "project": "mine/src/M005",
+  "files": [
+   "mine/src/M005/Sphere3D.tsx",
+   "mine/src/M005/space3d.tsx"
+  ],
+  "preview": "previews/M005.jpg"
+ }
+]

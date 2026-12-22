@@ -1,0 +1,1230 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "episode-scenes-112-125-20261018",
+  "components": [
+    {
+      "referenceId": "episode-scenes-1018-t01j",
+      "label": "T01j",
+      "compositionId": "EP120-FULL",
+      "entryPoint": "episodes/120/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          5412,
+          6037
+        ],
+        "finalVideo": "/absolute/project 4 Argon/02_最终输出/EP120-Gemini4-v2-4K60.mp4",
+        "timeRange": [
+          90.2,
+          100.62
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/120/src/scenes/GroupA.tsx",
+        "episodes/120/src/components/g4.tsx",
+        "episodes/120/src/index.tsx"
+      ],
+      "title": "实习生比喻：块一块块砸满主页，下方功能满格、审美很低",
+      "durationSeconds": 10.433
+    },
+    {
+      "referenceId": "episode-scenes-1018-t02k",
+      "label": "T02k",
+      "compositionId": "EP114-FULL",
+      "entryPoint": "episodes/114/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          1535,
+          2610
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          25.58,
+          43.5
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/114/src/scenes/S03.tsx",
+        "episodes/114/src/index.tsx"
+      ],
+      "title": "Logo 一分为二：两张身份卡各自点亮要讲的事",
+      "durationSeconds": 17.933
+    },
+    {
+      "referenceId": "episode-scenes-1018-t02l",
+      "label": "T02l",
+      "compositionId": "EP117-FULL",
+      "entryPoint": "episodes/117/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          8861,
+          9727
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          147.68,
+          162.12
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/117/src/scenes/S13.tsx",
+        "episodes/117/src/components/shared.tsx",
+        "episodes/117/src/index.tsx"
+      ],
+      "title": "仓库页推近安装命令 → 三张工具卡逐张盖“命令行”章",
+      "durationSeconds": 14.433
+    },
+    {
+      "referenceId": "episode-scenes-1018-t02m",
+      "label": "T02m",
+      "compositionId": "EP118-FULL",
+      "entryPoint": "episodes/118/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          5970,
+          6549
+        ],
+        "finalVideo": "/absolute/project 一周热点 1013/02_最终输出/EP118-Github一周热点-v4-4K60.mp4",
+        "timeRange": [
+          99.5,
+          109.15
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/118/src/scenes/ReaCases.tsx",
+        "episodes/118/src/components/ep118.tsx",
+        "episodes/118/src/index.tsx"
+      ],
+      "title": "卡片逐张加入、整组始终居中，最后一张抬起成结论",
+      "durationSeconds": 9.667
+    },
+    {
+      "referenceId": "episode-scenes-1018-t03g",
+      "label": "T03g",
+      "compositionId": "EP113-FULL",
+      "entryPoint": "episodes/113/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          4374,
+          4729
+        ],
+        "finalVideo": "/absolute/project Soulmate/02_最终输出/EP113-Soulmate-v4-4K60.mp4",
+        "timeRange": [
+          72.9,
+          78.82
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/113/src/scenes/B-ch2.tsx",
+        "episodes/113/src/scenes/B-icons.tsx",
+        "episodes/113/src/index.tsx"
+      ],
+      "title": "文件放进机器跑起来：下载 → 装上 → 运行中",
+      "durationSeconds": 5.933
+    },
+    {
+      "referenceId": "episode-scenes-1018-t03h",
+      "label": "T03h",
+      "compositionId": "EP113-FULL",
+      "entryPoint": "episodes/113/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          7587,
+          8281
+        ],
+        "finalVideo": "/absolute/project Soulmate/02_最终输出/EP113-Soulmate-v4-4K60.mp4",
+        "timeRange": [
+          126.45,
+          138.02
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/113/src/scenes/B-ch3.tsx",
+        "episodes/113/src/scenes/GroupC.tsx",
+        "episodes/113/src/components/e113.tsx",
+        "episodes/113/src/index.tsx"
+      ],
+      "title": "总览步骤轨收到顶部常驻，下方录屏逐步点亮",
+      "durationSeconds": 11.567
+    },
+    {
+      "referenceId": "episode-scenes-1018-t03i",
+      "label": "T03i",
+      "compositionId": "EP121-FULL",
+      "entryPoint": "episodes/121/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          15120,
+          15930
+        ],
+        "finalVideo": "/absolute/project AI 热点/02_最终输出/EP121-本周AI热点-v2-4K60.mp4",
+        "timeRange": [
+          252.0,
+          265.5
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/121/src/scenes/C-S10.tsx",
+        "episodes/121/src/scenes/C-common.tsx",
+        "episodes/121/src/index.tsx"
+      ],
+      "title": "能力条从满降到很低 → 旧录音 → 工具 → 重建声音，声波灰变紫",
+      "durationSeconds": 13.5
+    },
+    {
+      "referenceId": "episode-scenes-1018-t03j",
+      "label": "T03j",
+      "compositionId": "EP125-FULL",
+      "entryPoint": "episodes/125/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          8280,
+          9000
+        ],
+        "finalVideo": "/absolute/project Roadster/02_最终输出/EP125-TeslaRoadster-v1-4K60.mp4",
+        "timeRange": [
+          138.0,
+          150.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/125/src/scenes/D-s06.tsx",
+        "episodes/125/src/index.tsx"
+      ],
+      "title": "一排大字流程 A → B → C 逐个加入、整排居中",
+      "durationSeconds": 12.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t04j",
+      "label": "T04j",
+      "compositionId": "EP113-FULL",
+      "entryPoint": "episodes/113/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          10585,
+          11401
+        ],
+        "finalVideo": "/absolute/project Soulmate/02_最终输出/EP113-Soulmate-v4-4K60.mp4",
+        "timeRange": [
+          176.42,
+          190.02
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/113/src/scenes/GroupC.tsx",
+        "episodes/113/src/scenes/C-common.tsx",
+        "episodes/113/src/components/e113.tsx",
+        "episodes/113/src/index.tsx"
+      ],
+      "title": "两行“如果…就…”：条件胶囊 → 对应选择卡",
+      "durationSeconds": 13.6
+    },
+    {
+      "referenceId": "episode-scenes-1018-t04k",
+      "label": "T04k",
+      "compositionId": "S16",
+      "entryPoint": "episodes/112/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          24,
+          1044
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          170.0,
+          187.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/codex-episode-1-xhs",
+      "sourceCode": [
+        "episodes/112/src/NarrationScenes.tsx",
+        "episodes/112/src/latest/GridScenes.tsx",
+        "episodes/112/src/index.tsx"
+      ],
+      "title": "应用功能 ← API 卡逐张接入，对应功能点亮",
+      "durationSeconds": 17.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t05q",
+      "label": "T05q",
+      "compositionId": "EP117-FULL",
+      "entryPoint": "episodes/117/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          7800,
+          8861
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          130.0,
+          147.68
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/117/src/scenes/S12.tsx",
+        "episodes/117/src/components/shared.tsx",
+        "episodes/117/src/index.tsx"
+      ],
+      "title": "拆层对比：桌面版一层层涨内存，终端版一层文字窗口",
+      "durationSeconds": 17.667
+    },
+    {
+      "referenceId": "episode-scenes-1018-t05r",
+      "label": "T05r",
+      "compositionId": "EP121-FULL",
+      "entryPoint": "episodes/121/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          2100,
+          2880
+        ],
+        "finalVideo": "/absolute/project AI 热点/02_最终输出/EP121-本周AI热点-v2-4K60.mp4",
+        "timeRange": [
+          35.0,
+          48.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/121/src/scenes/A-S02.tsx",
+        "episodes/121/src/scenes/A-common.tsx",
+        "episodes/121/src/index.tsx"
+      ],
+      "title": "播放窗翻面换素材，再一分为二左右对照",
+      "durationSeconds": 13.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t08k",
+      "label": "T08k",
+      "compositionId": "EP114-FULL",
+      "entryPoint": "episodes/114/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          3657,
+          4772
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          60.95,
+          79.53
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/114/src/scenes/S05.tsx",
+        "episodes/114/src/lib/RecWindow.tsx",
+        "episodes/114/src/index.tsx"
+      ],
+      "title": "两页并排、同一批位置同步标出",
+      "durationSeconds": 18.567
+    },
+    {
+      "referenceId": "episode-scenes-1018-t08n",
+      "label": "T08n",
+      "compositionId": "EP116-FULL",
+      "entryPoint": "episodes/116/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          6263,
+          7357
+        ],
+        "finalVideo": "/absolute/project Code Opus 5.5/02_最终输出/EP116-Opus55-v1-4K60.mp4",
+        "timeRange": [
+          104.38,
+          122.62
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/116/src/scenes/S12.tsx",
+        "episodes/116/src/index.tsx"
+      ],
+      "title": "规则文件全景 → 相机逐条推近，每条配小演示",
+      "durationSeconds": 18.233
+    },
+    {
+      "referenceId": "episode-scenes-1018-t08o",
+      "label": "T08o",
+      "compositionId": "EP118-FULL",
+      "entryPoint": "episodes/118/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          6549,
+          6960
+        ],
+        "finalVideo": "/absolute/project 一周热点 1013/02_最终输出/EP118-Github一周热点-v4-4K60.mp4",
+        "timeRange": [
+          109.15,
+          116.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/118/src/scenes/Projects.tsx",
+        "episodes/118/src/components/ep118.tsx",
+        "episodes/118/src/index.tsx"
+      ],
+      "title": "仓库截图推近 Star 数 → 本周涨星黑胶囊滚动落定",
+      "durationSeconds": 6.867
+    },
+    {
+      "referenceId": "episode-scenes-1018-t08p",
+      "label": "T08p",
+      "compositionId": "EP118-FULL",
+      "entryPoint": "episodes/118/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          8400,
+          9560
+        ],
+        "finalVideo": "/absolute/project 一周热点 1013/02_最终输出/EP118-Github一周热点-v4-4K60.mp4",
+        "timeRange": [
+          140.0,
+          159.33
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/118/src/scenes/Projects.tsx",
+        "episodes/118/src/index.tsx"
+      ],
+      "title": "真实结构图逐个节点 Spotlight，旁边写清节点名",
+      "durationSeconds": 19.333
+    },
+    {
+      "referenceId": "episode-scenes-1018-t10i",
+      "label": "T10i",
+      "compositionId": "EP114-FULL",
+      "entryPoint": "episodes/114/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          6462,
+          6905
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          107.7,
+          115.08
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/114/src/scenes/S09.tsx",
+        "episodes/114/src/index.tsx"
+      ],
+      "title": "搜索框槽位换词：固定前缀 + 可换领域词",
+      "durationSeconds": 7.367
+    },
+    {
+      "referenceId": "episode-scenes-1018-t10j",
+      "label": "T10j",
+      "compositionId": "EP115-FULL",
+      "entryPoint": "episodes/115/src/index.tsx",
+      "nativeTiming": {
+        "fps": 30,
+        "frameRange": [
+          1148,
+          1727
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          38.27,
+          57.57
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/115/src/scenes/S04.tsx",
+        "episodes/115/src/components/mt.tsx",
+        "episodes/115/src/index.tsx"
+      ],
+      "title": "输入框里的提示词逐句跟读：压暗其余、毛刷刷亮当前句",
+      "durationSeconds": 19.267
+    },
+    {
+      "referenceId": "episode-scenes-1018-t10k",
+      "label": "T10k",
+      "compositionId": "EP123-30",
+      "entryPoint": "episodes/123/src/index.tsx",
+      "nativeTiming": {
+        "fps": 30,
+        "frameRange": [
+          720,
+          1260
+        ],
+        "finalVideo": "/absolute/project Personal Agent/02_最终输出/EP123-豆包盯低价-v5-4K30.mp4",
+        "timeRange": [
+          24.0,
+          42.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/123/src/Ep123.tsx",
+        "episodes/123/src/Phone.tsx",
+        "episodes/123/src/data.ts",
+        "episodes/123/src/track.ts",
+        "episodes/123/src/index.tsx"
+      ],
+      "title": "手机长图跟读：按真实滚动取景、推近、毛刷刷亮要读的句子",
+      "durationSeconds": 18.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t11n",
+      "label": "T11n",
+      "compositionId": "EP116-FULL",
+      "entryPoint": "episodes/116/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          7357,
+          8311
+        ],
+        "finalVideo": "/absolute/project Code Opus 5.5/02_最终输出/EP116-Opus55-v1-4K60.mp4",
+        "timeRange": [
+          122.62,
+          138.52
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/116/src/scenes/S13.tsx",
+        "episodes/116/src/index.tsx"
+      ],
+      "title": "素材墙筛选归类：变灰掉下 → 收成几列 → 新的补满空列",
+      "durationSeconds": 15.9
+    },
+    {
+      "referenceId": "episode-scenes-1018-t11o",
+      "label": "T11o",
+      "compositionId": "EP121-FULL",
+      "entryPoint": "episodes/121/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          3750,
+          4410
+        ],
+        "finalVideo": "/absolute/project AI 热点/02_最终输出/EP121-本周AI热点-v2-4K60.mp4",
+        "timeRange": [
+          62.5,
+          73.5
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/121/src/scenes/A-S03.tsx",
+        "episodes/121/src/scenes/A-common.tsx",
+        "episodes/121/src/index.tsx"
+      ],
+      "title": "四宫格同时播放，逐格点亮放大，最后黑胶囊总结",
+      "durationSeconds": 11.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t11p",
+      "label": "T11p",
+      "compositionId": "EP125-FULL",
+      "entryPoint": "episodes/125/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          15360,
+          15960
+        ],
+        "finalVideo": "/absolute/project Roadster/02_最终输出/EP125-TeslaRoadster-v1-4K60.mp4",
+        "timeRange": [
+          256.0,
+          266.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/125/src/scenes/F-S09.tsx",
+        "episodes/125/src/scenes/F-common.tsx",
+        "episodes/125/src/index.tsx"
+      ],
+      "title": "三张视频卡并排 → 收进一个大窗口 → 窗内跳切下一段",
+      "durationSeconds": 10.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t13g",
+      "label": "T13g",
+      "compositionId": "EP113-FULL",
+      "entryPoint": "episodes/113/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          2774,
+          3846
+        ],
+        "finalVideo": "/absolute/project Soulmate/02_最终输出/EP113-Soulmate-v4-4K60.mp4",
+        "timeRange": [
+          46.23,
+          64.1
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/113/src/scenes/B-ch1.tsx",
+        "episodes/113/src/scenes/B-icons.tsx",
+        "episodes/113/src/index.tsx"
+      ],
+      "title": "比喻场景解锁：上锁的菜谱弹开、文件落到自己的机器",
+      "durationSeconds": 17.867
+    },
+    {
+      "referenceId": "episode-scenes-1018-t13h",
+      "label": "T13h",
+      "compositionId": "EP118-FULL",
+      "entryPoint": "episodes/118/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          10020,
+          10807
+        ],
+        "finalVideo": "/absolute/project 一周热点 1013/02_最终输出/EP118-Github一周热点-v4-4K60.mp4",
+        "timeRange": [
+          167.0,
+          180.12
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/118/src/scenes/Projects.tsx",
+        "episodes/118/src/index.tsx"
+      ],
+      "title": "骨架屏 → 需要时自上而下擦出真实画面",
+      "durationSeconds": 13.133
+    },
+    {
+      "referenceId": "episode-scenes-1018-t14k",
+      "label": "T14k",
+      "compositionId": "EP117-FULL",
+      "entryPoint": "episodes/117/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          1109,
+          1794
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          18.48,
+          29.9
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/117/src/scenes/S03.tsx",
+        "episodes/117/src/components/shared.tsx",
+        "episodes/117/src/index.tsx"
+      ],
+      "title": "终端流程逐行完成，旁边 Token 计量卡始终为 0",
+      "durationSeconds": 11.433
+    },
+    {
+      "referenceId": "episode-scenes-1018-t14l",
+      "label": "T14l",
+      "compositionId": "EP120-FULL",
+      "entryPoint": "episodes/120/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          8730,
+          9231
+        ],
+        "finalVideo": "/absolute/project 4 Argon/02_最终输出/EP120-Gemini4-v2-4K60.mp4",
+        "timeRange": [
+          145.5,
+          153.85
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/120/src/scenes/GroupB.tsx",
+        "episodes/120/src/components/g4.tsx",
+        "episodes/120/src/index.tsx"
+      ],
+      "title": "作品能玩 → 一条进度停在左边，离“真正好用”还很远",
+      "durationSeconds": 8.367
+    },
+    {
+      "referenceId": "episode-scenes-1018-t14m",
+      "label": "T14m",
+      "compositionId": "EP120-FULL",
+      "entryPoint": "episodes/120/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          15210,
+          15840
+        ],
+        "finalVideo": "/absolute/project 4 Argon/02_最终输出/EP120-Gemini4-v2-4K60.mp4",
+        "timeRange": [
+          253.5,
+          264.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/120/src/scenes/C-S09.tsx",
+        "episodes/120/src/scenes/C-common.tsx",
+        "episodes/120/src/components/g4.tsx",
+        "episodes/120/src/index.tsx"
+      ],
+      "title": "长时间条压成短条，再拆成片段块、光标替换其中一块",
+      "durationSeconds": 10.5
+    },
+    {
+      "referenceId": "episode-scenes-1018-t14n",
+      "label": "T14n",
+      "compositionId": "EP121-FULL",
+      "entryPoint": "episodes/121/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          6960,
+          7320
+        ],
+        "finalVideo": "/absolute/project AI 热点/02_最终输出/EP121-本周AI热点-v2-4K60.mp4",
+        "timeRange": [
+          116.0,
+          122.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/121/src/scenes/B-s0405.tsx",
+        "episodes/121/src/scenes/B-parts.tsx",
+        "episodes/121/src/index.tsx"
+      ],
+      "title": "视频旁一排计数点逐个点亮，最后一个变紫",
+      "durationSeconds": 6.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t15p",
+      "label": "T15p",
+      "compositionId": "EP120-FULL",
+      "entryPoint": "episodes/120/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          5010,
+          5430
+        ],
+        "finalVideo": "/absolute/project 4 Argon/02_最终输出/EP120-Gemini4-v2-4K60.mp4",
+        "timeRange": [
+          83.5,
+          90.5
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/120/src/scenes/GroupA.tsx",
+        "episodes/120/src/components/g4.tsx",
+        "episodes/120/src/index.tsx"
+      ],
+      "title": "两行榜单：对比条长出、分数滚动，差距一眼看清",
+      "durationSeconds": 7.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t16f",
+      "label": "T16f",
+      "compositionId": "EP121-FULL",
+      "entryPoint": "episodes/121/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          9882,
+          10320
+        ],
+        "finalVideo": "/absolute/project AI 热点/02_最终输出/EP121-本周AI热点-v2-4K60.mp4",
+        "timeRange": [
+          164.7,
+          172.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/121/src/scenes/B-s0607.tsx",
+        "episodes/121/src/scenes/B-parts.tsx",
+        "episodes/121/src/index.tsx"
+      ],
+      "title": "版本号小数位逐格上翻，落定最新版本",
+      "durationSeconds": 7.3
+    },
+    {
+      "referenceId": "episode-scenes-1018-t16g",
+      "label": "T16g",
+      "compositionId": "EP125-FULL",
+      "entryPoint": "episodes/125/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          2070,
+          2615
+        ],
+        "finalVideo": "/absolute/project Roadster/02_最终输出/EP125-TeslaRoadster-v1-4K60.mp4",
+        "timeRange": [
+          34.5,
+          43.58
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/125/src/scenes/B-S02.tsx",
+        "episodes/125/src/scenes/B-common.tsx",
+        "episodes/125/src/index.tsx"
+      ],
+      "title": "时间轴往回擦：承诺被划掉，“一拖 N 年 / 交付 0”落定",
+      "durationSeconds": 9.067
+    },
+    {
+      "referenceId": "episode-scenes-1018-t17h",
+      "label": "T17h",
+      "compositionId": "EP114-FULL",
+      "entryPoint": "episodes/114/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          12300,
+          13320
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          205.0,
+          222.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/114/src/scenes/S16.tsx",
+        "episodes/114/src/components/v2c-kit.tsx",
+        "episodes/114/src/lib/RecWindow.tsx",
+        "episodes/114/src/index.tsx"
+      ],
+      "title": "命令块变成 AI 对话框：不用自己敲，交给 Codex",
+      "durationSeconds": 17.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t17i",
+      "label": "T17i",
+      "compositionId": "EP117-FULL",
+      "entryPoint": "episodes/117/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          3176,
+          3609
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          52.93,
+          60.15
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/117/src/scenes/S06.tsx",
+        "episodes/117/src/components/s06-Mac.tsx",
+        "episodes/117/src/components/shared.tsx",
+        "episodes/117/src/index.tsx"
+      ],
+      "title": "Mac 聚焦搜索打开 App：键帽按下 → 搜索 → 回车开窗",
+      "durationSeconds": 7.233
+    },
+    {
+      "referenceId": "episode-scenes-1018-t17j",
+      "label": "T17j",
+      "compositionId": "EP117-FULL",
+      "entryPoint": "episodes/117/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          14421,
+          15102
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          240.35,
+          251.7
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/117/src/scenes/S18.tsx",
+        "episodes/117/src/components/shared.tsx",
+        "episodes/117/src/components/s10-Finder.tsx",
+        "episodes/117/src/index.tsx"
+      ],
+      "title": "命令丢给终端 → 窗口吸进 Dock → 回来成片已在文件夹",
+      "durationSeconds": 11.367
+    },
+    {
+      "referenceId": "episode-scenes-1018-t17k",
+      "label": "T17k",
+      "compositionId": "S19",
+      "entryPoint": "episodes/112/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          46,
+          646
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          214.0,
+          224.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/codex-episode-1-xhs",
+      "sourceCode": [
+        "episodes/112/src/NarrationScenes.tsx",
+        "episodes/112/src/env/index.tsx",
+        "episodes/112/src/index.tsx"
+      ],
+      "title": "项目目录里出现 .env，打开成编辑器亮出 API_KEY 一行",
+      "durationSeconds": 10.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t18j",
+      "label": "T18j",
+      "compositionId": "EP121-FULL",
+      "entryPoint": "episodes/121/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          11430,
+          12030
+        ],
+        "finalVideo": "/absolute/project AI 热点/02_最终输出/EP121-本周AI热点-v2-4K60.mp4",
+        "timeRange": [
+          190.5,
+          200.5
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/121/src/scenes/C-S08.tsx",
+        "episodes/121/src/scenes/C-common.tsx",
+        "episodes/121/src/index.tsx"
+      ],
+      "title": "产品图尺寸标注线 → 尺寸胶囊，再逐个亮起认出的人",
+      "durationSeconds": 10.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t18k",
+      "label": "T18k",
+      "compositionId": "EP125-FULL",
+      "entryPoint": "episodes/125/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          5940,
+          6600
+        ],
+        "finalVideo": "/absolute/project Roadster/02_最终输出/EP125-TeslaRoadster-v1-4K60.mp4",
+        "timeRange": [
+          99.0,
+          110.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/125/src/scenes/GroupC.tsx",
+        "episodes/125/src/index.tsx"
+      ],
+      "title": "实拍画面上叠随镜头移动的示意箭头，窗下一句大字",
+      "durationSeconds": 11.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t20s",
+      "label": "T20s",
+      "compositionId": "EP115-FULL",
+      "entryPoint": "episodes/115/src/index.tsx",
+      "nativeTiming": {
+        "fps": 30,
+        "frameRange": [
+          0,
+          358
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          0.0,
+          11.93
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/115/src/scenes/S01.tsx",
+        "episodes/115/src/components/mt.tsx",
+        "episodes/115/src/lib/warp.ts",
+        "episodes/115/src/index.tsx"
+      ],
+      "title": "实拍快切开场：收成一张卡，物料一叠叠累计复制",
+      "durationSeconds": 11.933
+    },
+    {
+      "referenceId": "episode-scenes-1018-t20t",
+      "label": "T20t",
+      "compositionId": "EP115-FULL",
+      "entryPoint": "episodes/115/src/index.tsx",
+      "nativeTiming": {
+        "fps": 30,
+        "frameRange": [
+          358,
+          680
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          11.93,
+          22.67
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/115/src/scenes/S02.tsx",
+        "episodes/115/src/components/mt.tsx",
+        "episodes/115/src/index.tsx"
+      ],
+      "title": "只剩一条链接 → 成品浮起 → 计时圆盘画出 N 分钟",
+      "durationSeconds": 10.733
+    },
+    {
+      "referenceId": "episode-scenes-1018-t20u",
+      "label": "T20u",
+      "compositionId": "EP119-FULL",
+      "entryPoint": "episodes/119/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          0,
+          804
+        ],
+        "finalVideo": "/absolute/project 超好用工具推荐/02_最终输出/EP119-Github超好用工具推荐-v6-4K60.mp4",
+        "timeRange": [
+          0.0,
+          13.4
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/119/src/scenes/Open6.tsx",
+        "episodes/119/src/components/ckit.tsx",
+        "episodes/119/src/components/ep.tsx",
+        "episodes/119/src/index.tsx"
+      ],
+      "title": "一排付费价签同时划掉 → 盖“免费·开源”章 → 效果图压上",
+      "durationSeconds": 13.4
+    },
+    {
+      "referenceId": "episode-scenes-1018-t20v",
+      "label": "T20v",
+      "compositionId": "EP121-FULL",
+      "entryPoint": "episodes/121/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          0,
+          1050
+        ],
+        "finalVideo": "/absolute/project AI 热点/02_最终输出/EP121-本周AI热点-v2-4K60.mp4",
+        "timeRange": [
+          0.0,
+          17.5
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/121/src/scenes/A-S01.tsx",
+        "episodes/121/src/scenes/A-common.tsx",
+        "episodes/121/src/index.tsx"
+      ],
+      "title": "周报快闪开场：实拍快切 + 大字黑胶囊换字 + 三张结果卡",
+      "durationSeconds": 17.5
+    },
+    {
+      "referenceId": "episode-scenes-1018-t20w",
+      "label": "T20w",
+      "compositionId": "EP122-1080x60",
+      "entryPoint": "episodes/122/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          0,
+          240
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          0.0,
+          4.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/122/src/components/LogoIntros.tsx",
+        "episodes/122/src/Ep122.tsx",
+        "episodes/122/src/components/_shared.ts",
+        "episodes/122/src/index.tsx"
+      ],
+      "title": "1 秒 Logo 弹入，交给大播放窗里的真实录屏",
+      "durationSeconds": 4.0
+    },
+    {
+      "referenceId": "episode-scenes-1018-t20x",
+      "label": "T20x",
+      "compositionId": "EP125-FULL",
+      "entryPoint": "episodes/125/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          0,
+          576
+        ],
+        "finalVideo": "/absolute/project Roadster/02_最终输出/EP125-TeslaRoadster-v1-4K60.mp4",
+        "timeRange": [
+          0.0,
+          9.6
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/125/src/scenes/GroupA.tsx",
+        "episodes/125/src/index.tsx"
+      ],
+      "title": "实拍开场：大胶囊砸下、相机关键帧，细线托架标出画面对象",
+      "durationSeconds": 9.6
+    },
+    {
+      "referenceId": "episode-scenes-1018-t21f",
+      "label": "T21f",
+      "compositionId": "EP117-FULL",
+      "entryPoint": "episodes/117/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          15420,
+          16119
+        ],
+        "finalVideo": "/absolute/project",
+        "timeRange": [
+          257.0,
+          268.65
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/117/src/scenes/S19.tsx",
+        "episodes/117/src/components/shared.tsx",
+        "episodes/117/src/index.tsx"
+      ],
+      "title": "收尾比喻：一排小人原地，Fred 头像往前跳一大步",
+      "durationSeconds": 11.667
+    },
+    {
+      "referenceId": "episode-scenes-1018-t21g",
+      "label": "T21g",
+      "compositionId": "EP120-FULL",
+      "entryPoint": "episodes/120/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          16065,
+          16920
+        ],
+        "finalVideo": "/absolute/project 4 Argon/02_最终输出/EP120-Gemini4-v2-4K60.mp4",
+        "timeRange": [
+          267.75,
+          282.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/120/src/scenes/C-S10.tsx",
+        "episodes/120/src/scenes/C-common.tsx",
+        "episodes/120/src/components/g4.tsx",
+        "episodes/120/src/index.tsx"
+      ],
+      "title": "成绩单：灰色条目按口播逐条打勾/半/叉，行从灰变墨",
+      "durationSeconds": 14.267
+    },
+    {
+      "referenceId": "episode-scenes-1018-t22f",
+      "label": "T22f",
+      "compositionId": "EP121-FULL",
+      "entryPoint": "episodes/121/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          13068,
+          14280
+        ],
+        "finalVideo": "/absolute/project AI 热点/02_最终输出/EP121-本周AI热点-v2-4K60.mp4",
+        "timeRange": [
+          217.8,
+          238.0
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/121/src/scenes/C-S09.tsx",
+        "episodes/121/src/scenes/C-common.tsx",
+        "episodes/121/src/index.tsx"
+      ],
+      "title": "快讯轮播外壳：序号标题 + 大播放窗 + 要点胶囊，左滑换下一条",
+      "durationSeconds": 20.2
+    },
+    {
+      "referenceId": "episode-scenes-1018-t22g",
+      "label": "T22g",
+      "compositionId": "EP125-FULL",
+      "entryPoint": "episodes/125/src/index.tsx",
+      "nativeTiming": {
+        "fps": 60,
+        "frameRange": [
+          870,
+          1410
+        ],
+        "finalVideo": "/absolute/project Roadster/02_最终输出/EP125-TeslaRoadster-v1-4K60.mp4",
+        "timeRange": [
+          14.5,
+          23.5
+        ]
+      },
+      "runtime": "skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "episodes/125/src/scenes/GroupA.tsx",
+        "episodes/125/src/index.tsx"
+      ],
+      "title": "竖屏信息流刷过 → 定在一条 → 查证卡弹出官方视频",
+      "durationSeconds": 9.0
+    }
+  ]
+}

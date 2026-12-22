@@ -7,7 +7,8 @@
 | Skill | 简介 | 来源 |
 | --- | --- | --- |
 | [`motion-explainer`](skills/motion-explainer/SKILL.md) | 用代码（`skia-canvas` + Python 合成配乐）制作 30–60 秒动效短片，默认竖版 9:16、支持横版 16:9，有/无口播皆可。 | [jeszhou/motion-explainer](https://github.com/jeszhou/motion-explainer) |
-| [`hand-drawn-cover`](skills/hand-drawn-cover/SKILL.md) | 手绘风口播视频封面：暖米纸底 + 排线马克笔大标题 + 白边虚线真人抠图 + 手绘流程图/截图，支持 3:4、4:3、16:9 三尺寸。 | [jeszhou/hand-drawn-cover](https://github.com/jeszhou/hand-drawn-cover) |
+| [`hand-drawn-cover`](skills/hand-drawn-cover/SKILL.md) | 口播视频封面：默认日系暗调木质（人在深色木屋里、侧光、粗宋体竖排标题），也可做手绘风：暖米纸底 + 排线马克笔大标题 + 白边虚线真人抠图 + 手绘流程图/截图，支持 3:4、4:3、16:9 三尺寸。 | [jeszhou/hand-drawn-cover](https://github.com/jeszhou/hand-drawn-cover) |
+| [`auto-motion-edit`](skills/auto-motion-edit/SKILL.md) | 全自动动效口播剪辑（横屏）：输入配音和逐字稿，逐字对时、分段、按画面检索组件库、改写场景、两道看帧关卡、动态和可读性检查，1080p30 预览，确认后出 4K60。 | 本地；套件、骨架和组件库来自 [FredTalk](https://github.com/njrhts2kvv-star/FredTalk)（MIT） |
 | [`paper-popup`](skills/paper-popup/SKILL.md) | 纸面立体书：米白纸面上的 2D + 2.5D 横屏口播动画（HyperFrames + CSS 3D），概念做成从纸上翻起的纸片，镜头在俯视平面和立体场景间切换；先写逐句动作表再写代码；主持人只用照片/圆贴纸、不抠像。 | 本地 `template/paper` |
 | [`depth-explainer`](skills/depth-explainer/SKILL.md) | 有层次感的插画口播动效（横屏）：真人大框开场，镜头甩进 AI 插画搭成的三层纵深世界（远景 0.4 / 中景 / 前景 1.5 视差、接触阴影、景深），一个贯穿的"你"在演比喻；先写素材地图、逐句动作表、冷读测试；纸卡逐字点亮字幕；video-explainer（HyperFrames + GSAP）渲染并自带质检。 | 本地（合并 illus-ae + video-explainer + paper-popup 方法） |
 | [`illus-ae`](skills/illus-ae/SKILL.md) | 插画素材 + AE 代码动画的口播包装：AI 按统一水粉丝网画风画白底素材拼图、脚本抠图，After Effects 脚本（aftereffects-plus MCP）逐帧写关键帧，跟口播逐字对齐，aerender 出横屏或竖屏成片。 | 本地 |

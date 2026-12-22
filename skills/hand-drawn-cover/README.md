@@ -1,6 +1,6 @@
 # hand-drawn-cover
 
-手绘风口播视频封面 skill（适用于 Claude Code / Codex 等支持 skill 的 AI 工具）。
+口播视频封面 skill：默认日系暗调木质风格（见 [references/dark-wood.md](references/dark-wood.md)），也能做手绘风（适用于 Claude Code / Codex 等支持 skill 的 AI 工具）。
 
 输入口播稿 + 出镜人物照 → 出标题给你选 → 设计手绘流程图 → AI 生图出 3:4 封面，再补 4:3、16:9。
 风格：暖米纸底 + 排线马克笔大标题 + 白边虚线描边的真人抠图 + 手绘流程图或截图。

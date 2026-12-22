@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "fred-chapter-transitions-wave2-20261014",
+  "components": [
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t12u",
+      "label": "T12u",
+      "compositionId": "T12u-FillUp",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T12u-FillUp.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "灌满序号：空心大序号从下往上灌满",
+      "durationSeconds": 3.0
+    },
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t12v",
+      "label": "T12v",
+      "compositionId": "T12v-KeyPress",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T12v-KeyPress.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "按下数字键：一颗键帽按下进入本章",
+      "durationSeconds": 3.0
+    },
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t12w",
+      "label": "T12w",
+      "compositionId": "T12w-RingProgress",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T12w-RingProgress.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "进度环：圆环走到本章所占的一格",
+      "durationSeconds": 3.0
+    },
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t12x",
+      "label": "T12x",
+      "compositionId": "T12x-PageTurn",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T12x-PageTurn.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "翻书页：上一章整页翻过去",
+      "durationSeconds": 3.0
+    },
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t12z",
+      "label": "T12z",
+      "compositionId": "T12z-Elevator",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T12z-Elevator.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "电梯到站：楼层跳到本章，门打开",
+      "durationSeconds": 3.0
+    },
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t23a",
+      "label": "T23a",
+      "compositionId": "T23a-AgendaTick",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T23a-AgendaTick.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "目录打勾：上一章勾掉，高亮下移到本章",
+      "durationSeconds": 3.0
+    },
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t23b",
+      "label": "T23b",
+      "compositionId": "T23b-NewTab",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T23b-NewTab.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "新开标签页：标签栏里开出本章",
+      "durationSeconds": 3.0
+    },
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t23c",
+      "label": "T23c",
+      "compositionId": "T23c-Notify",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T23c-Notify.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "通知弹出：本章像一条通知滑进来再展开",
+      "durationSeconds": 3.0
+    },
+    {
+      "referenceId": "fred-chapter-transitions-wave2-t23d",
+      "label": "T23d",
+      "compositionId": "T23d-HorizonLine",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T23d-HorizonLine.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "地平线：一条线划开画面，序号升起",
+      "durationSeconds": 3.0
+    }
+  ]
+}

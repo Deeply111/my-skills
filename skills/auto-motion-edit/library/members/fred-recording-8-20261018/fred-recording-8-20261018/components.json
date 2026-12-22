@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "fred-recording-8-20261018",
+  "components": [
+    {
+      "referenceId": "fred-recording-8-t09q",
+      "label": "T09q",
+      "compositionId": "T09q-JumpCutMarks",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T09q-JumpCutMarks.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "长录屏跳读：时间条标出几处，播放头逐处跳过去",
+      "durationSeconds": 7.0
+    },
+    {
+      "referenceId": "fred-recording-8-t09r",
+      "label": "T09r",
+      "compositionId": "T09r-SpeedRamp",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T09r-SpeedRamp.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "录屏变速：原速 → 快进 → 回原速看结果",
+      "durationSeconds": 6.0
+    },
+    {
+      "referenceId": "fred-recording-8-t09s",
+      "label": "T09s",
+      "compositionId": "T09s-ClickTrail",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T09s-ClickTrail.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "点击足迹：每次点击留下序号，最后连成一条路径回看",
+      "durationSeconds": 6.0
+    },
+    {
+      "referenceId": "fred-recording-8-t09t",
+      "label": "T09t",
+      "compositionId": "T09t-DragIntoChat",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T09t-DragIntoChat.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "拖文件进对话框：从文件夹拖进去，落成附件",
+      "durationSeconds": 5.0
+    },
+    {
+      "referenceId": "fred-recording-8-t09v",
+      "label": "T09v",
+      "compositionId": "T09v-PickerSwitch",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T09v-PickerSwitch.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "下拉切换：选择器展开，选中一项，标签改写",
+      "durationSeconds": 4.0
+    },
+    {
+      "referenceId": "fred-recording-8-t09w",
+      "label": "T09w",
+      "compositionId": "T09w-ParallelRuns",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T09w-ParallelRuns.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "一个变多个：同一窗口复制成几份同时跑",
+      "durationSeconds": 6.0
+    },
+    {
+      "referenceId": "fred-recording-8-t09z",
+      "label": "T09z",
+      "compositionId": "T09z-MentionChip",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T09z-MentionChip.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "@ 引用：输入 @，联想列表弹出，选中后变成框内标签",
+      "durationSeconds": 4.0
+    },
+    {
+      "referenceId": "fred-recording-8-t08l",
+      "label": "T08l",
+      "compositionId": "T08l-MinimapJump",
+      "entryPoint": "source/src/index.tsx",
+      "nativeTiming": null,
+      "runtime": "/absolute/fredtalk/skills/_runtime/remotion/library-remakes-20260916",
+      "sourceCode": [
+        "source/src/components/T08l-MinimapJump.tsx",
+        "source/src/kit/theme.ts",
+        "source/src/kit/ui.tsx",
+        "source/src/registry.ts"
+      ],
+      "title": "长页小地图：侧边缩略条标位置，一跳到下一处",
+      "durationSeconds": 6.0
+    }
+  ]
+}
