@@ -1,6 +1,6 @@
 {
  "说明": "改名单只改这个文件。海外为主，国内只作补充。门槛先跑几天再调。",
- "单次调用上限": 90,
+ "单次调用上限": 150,
  "x账号": {
   "官方": [
    "ClaudeDevs",
@@ -161,6 +161,55 @@
   ]
  },
  "方向补充": {
+  "成品": {
+   "说明": "直接扫正在火的、用 AI 做出来的东西，给用法玩法和项目两个方向供料。杂质多，要靠人挑",
+   "x搜索": [
+    "(AI OR claude OR gpt OR gemini) (\"I made\" OR \"I built\" OR \"I asked\") filter:videos min_faves:3000",
+    "(claude OR gpt OR gemini OR codex) filter:videos min_faves:5000",
+    "(AI OR claude OR gpt) (\"one prompt\" OR \"one shot\" OR \"from scratch\") filter:videos min_faves:2000",
+    "(\"made with\" OR \"built with\" OR \"vibe coded\") (AI OR claude OR gpt OR codex) filter:videos min_faves:2000",
+    "(three.js OR webgl OR blender OR 3D) (claude OR gpt OR codex OR AI) filter:videos min_faves:1500",
+    "AI (illusion OR trick OR \"you can only see\" OR pause) filter:videos min_faves:3000"
+   ],
+   "x搜索规则": {
+    "天数": 14,
+    "最低收藏": 1500
+   },
+   "reddit": [
+    "subreddit:ClaudeAI built",
+    "subreddit:ChatGPT made",
+    "subreddit:SideProject AI",
+    "subreddit:singularity",
+    "subreddit:InternetIsBeautiful"
+   ],
+   "reddit最低分": 300
+  },
+  "大佬": {
+   "说明": "来自开源项目 follow-builders 里我们没有的 15 个。做出东西或讲用法的（含企业和团队怎么用 AI）归用法玩法、项目，其余讲看法的按人文哲学方向挑",
+   "只留沾AI的": true,
+   "x账号": [
+    "joshwoodward",
+    "thenanyu",
+    "realmadhuguru",
+    "_catwu",
+    "GoogleLabs",
+    "amasad",
+    "rauchg",
+    "levie",
+    "ryolu_",
+    "garrytan",
+    "mattturck",
+    "zarazhangrui",
+    "nikunj",
+    "adityaag",
+    "sama"
+   ],
+   "x规则": {
+    "天数": 14,
+    "最低收藏": 500,
+    "倍数时最低收藏": 300
+   }
+  },
   "人文哲学": {
    "说明": "只收有分量的人和刊物，2026-12-23 逐个核实过在更新",
    "只留沾AI的": true,

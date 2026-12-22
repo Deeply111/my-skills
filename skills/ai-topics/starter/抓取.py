@@ -4,6 +4,7 @@
   python 抓取.py 推文 推文ID ...     取推文或 X 长文全文
   python 抓取.py 字幕 视频ID         取 YouTube 字幕全文，存到 数据/字幕/视频ID.txt（约 0.016 美元）
   python 抓取.py 找 "英文词" ...      按主题搜近期海外内容：X、Reddit、HN（每词约 0.004 美元）
+  python 抓取.py 评论 链接 ...        看热评：观众在问什么、挑什么毛病。支持 X、Reddit、YouTube（每条约 0.01 美元）
   python 抓取.py 推送 选题单/日期.md  用 PushPlus 推到微信（需环境变量 PUSHPLUS_TOKEN）
 密钥读环境变量 TIKHUB_API_KEY。"""
 import datetime as dt, html, json, os, re, statistics as st, sys, threading, time
@@ -91,8 +92,8 @@ def x_user(name, c=None):
     return out
 
 
-def x_search(q):
-    c = CFG["x搜索"]; since = (dt.date.today() - dt.timedelta(days=c["天数"])).isoformat()
+def x_search(q, c=None):
+    c = c or CFG["x搜索"]; since = (dt.date.today() - dt.timedelta(days=c["天数"])).isoformat()
     T = tik("twitter/web/fetch_search_timeline", {"keyword": f"{q} since:{since}", "search_type": "Top"}).get("timeline") or []
     return [i for i in (tweet(t) for t in T if t.get("created_at") and t.get("tweet_id")) if i["热度"] >= c["最低收藏"] and i["天龄"] <= c["天数"] + 1]
 
@@ -110,11 +111,11 @@ def youtube(kv, c=None):
     return out
 
 
-def reddit(q, span="week"):
+def reddit(q, span="week", least=None):
     out = []
     for c in tik("reddit/app/fetch_dynamic_search", {"query": q, "search_type": "post", "sort": "TOP", "time_range": span, "need_format": "true"}).get("children") or []:
         p = c.get("post") or {}
-        if (p.get("score") or 0) >= CFG["reddit"]["最低分"] and not p.get("isNsfw"):
+        if (p.get("score") or 0) >= (least or CFG["reddit"]["最低分"]) and not p.get("isNsfw"):
             ts = dt.datetime.strptime(p["createdAt"], "%Y-%m-%dT%H:%M:%S.%f%z").timestamp()
             out.append(item("rd:" + p["id"], "海外", "Reddit", p["permalink"].split("/")[2], flat(p["postTitle"], 160), "https://www.reddit.com" + p["permalink"], ts,
                             f"分{p['score']} 评{p.get('commentCount')}", p["score"], None, flat((p.get("content") or {}).get("markdown"), 700)))
@@ -172,6 +173,8 @@ def extra(a):
     """按方向补的来源：每个方向用自己的门槛，结果带方向标签；综合类来源只留沾 AI 的。"""
     way, f, v = a; g = CFG["方向补充"][way]
     if f is x_user: L = x_user(v, {**CFG["x账号"], **g.get("x规则", {})})
+    elif f is x_search: L = x_search(v, {**CFG["x搜索"], **g.get("x搜索规则", {})})
+    elif f is reddit: L = reddit(v, least=g.get("reddit最低分"))
     elif f is youtube: L = youtube(v, {**CFG["youtube规则"], **g.get("youtube规则", {})})
     elif f is rss: L = rss(v, g.get("博客天数"), 40)          # 综合媒体先多取，筛掉不沾 AI 的再截断
     else: L = f(v)
@@ -213,7 +216,7 @@ def fetch():
         + [(github, c["github"]["查询"])] + [(rss, kv) for kv in c["rss"].items()] + [(lambda kv: blog(kv, state), kv) for kv in c["网页博客"].items()] \
         + [(douyin, q) for q in c["国内"]["抖音低粉榜词"]] + [(xhs, q) for q in c["国内"]["小红书词"]]
     for way, g in c.get("方向补充", {}).items():
-        jobs += [(extra, (way, f, v)) for f, V in ((x_user, g.get("x账号", [])), (youtube, g.get("youtube频道", {}).items()), (rss, g.get("rss", {}).items()), (reddit, g.get("reddit", []))) for v in V]
+        jobs += [(extra, (way, f, v)) for f, V in ((x_user, g.get("x账号", [])), (x_search, g.get("x搜索", [])), (youtube, g.get("youtube频道", {}).items()), (rss, g.get("rss", {}).items()), (reddit, g.get("reddit", []))) for v in V]
     def run(j):
         try: return j[0](j[1])
         except Exception as e: errors.append(f"{getattr(j[0], '__name__', '')} {j[1]}: {type(e).__name__} {str(e)[:80]}"); return []
@@ -298,6 +301,27 @@ def find(words):
         for i in L: print(f"- [{i['id']}] {i['指标']} | 发布 {i['发布']} | {i['作者']} | {i['标题']}\n  {i['链接']}\n  {i['正文'][:300]}")
 
 
+
+def comments(urls):
+    """取热评，按赞排序；X 上去掉作者自己的回复，另外两家分不出来。"""
+    for u in urls:
+        got = []; x = re.search(r"(?:x|twitter)\.com/[^/]+/status/(\d+)", u); rd = re.search(r"/comments/([a-z0-9]+)", u); yt = re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", u)
+        if x:
+            d = tik("twitter/web/fetch_post_comments", {"tweet_id": x[1]}); me = (d.get("author") or {}).get("screen_name")
+            got = [(t.get("likes"), t.get("text")) for t in d.get("thread") or [] if (t.get("author") or {}).get("screen_name") != me]
+        elif rd:
+            d = tik("reddit/app/fetch_post_comments", {"post_id": "t3_" + rd[1], "sort_type": "TOP"})
+            for t in (((d.get("postInfoById") or {}).get("commentForest") or {}).get("trees") or []):
+                n = t.get("node") or {}; got.append((n.get("score"), (n.get("content") or {}).get("markdown")))
+        elif yt:
+            got = [(c.get("like_count"), c.get("content")) for c in tik("youtube/web_v2/get_video_comments", {"video_id": yt[1]}).get("comments") or []]
+        else: print("##", u, "\n  只支持 X、Reddit、YouTube 的链接"); continue
+        def num(s):                              # YouTube 会写成 1.2K、1.2万
+            m = re.match(r"([\d.]+)\s*([KkMm万]?)", str(s or 0).replace(",", "")); return int(float(m[1]) * {"k": 1e3, "m": 1e6, "万": 1e4}.get(m[2].lower(), 1)) if m else 0
+        L = sorted(((num(a), flat(b, 300)) for a, b in got if b), key=lambda i: -i[0])
+        print(f"## {u}（取到 {len(L)} 条）"); print("\n".join(f"- 赞{a} {b}" for a, b in L[:25]) or "  没取到评论")
+
+
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     cmd, args = (sys.argv[1] if len(sys.argv) > 1 else ""), sys.argv[2:]
@@ -317,5 +341,6 @@ if __name__ == "__main__":
         print("PushPlus 已收下（异步发送，以手机收到为准），流水号", r.get("data"))
     elif cmd == "字幕": captions(args[0])
     elif cmd == "找": find(args)
+    elif cmd == "评论": comments(args)
     else: print(__doc__)
-    if cmd in ("查重", "推文", "字幕", "找"): print(f"（{used['次']} 次，约 {used['美元']:.3f} 美元）", errors or "")
+    if cmd in ("查重", "推文", "字幕", "找", "评论"): print(f"（{used['次']} 次，约 {used['美元']:.3f} 美元）", errors or "")
