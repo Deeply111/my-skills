@@ -59,11 +59,12 @@ def free(url, what):
 
 
 def age(ts): return (NOW - ts) / 86400
+def when(ts): return dt.datetime.fromtimestamp(ts).strftime("%Y-%m-%d %H:%M")      # 本机时间，即北京时间
 def flat(s, n): return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()[:n]
 
 
 def item(id, 区, 源, 作者, 标题, 链接, ts, 指标, 热度, 倍数=None, 正文=""):
-    return dict(id=id, 区=区, 源=源, 作者=作者, 标题=标题, 链接=链接, 发布=dt.datetime.fromtimestamp(ts).strftime("%Y-%m-%d"),
+    return dict(id=id, 区=区, 源=源, 作者=作者, 标题=标题, 链接=链接, 发布=when(ts),
                 天龄=round(age(ts), 1), 指标=指标, 热度=热度, 倍数=倍数, 正文=正文)
 
 
@@ -77,8 +78,8 @@ def tweet(t, 倍数=None, who=None):
                 parsedate_to_datetime(t["created_at"]).timestamp(), f"收藏{bm} 赞{t.get('favorites')} 看{t.get('views')}", bm, 倍数, body)
 
 
-def x_user(name):
-    c = CFG["x账号"]
+def x_user(name, c=None):
+    c = c or CFG["x账号"]
     T = [t for t in tik("twitter/web/fetch_user_post_tweet", {"screen_name": name}).get("timeline") or []
          if t.get("created_at") and not t.get("retweeted_tweet") and not (t.get("text") or "").startswith("RT @")]
     out = []
@@ -96,8 +97,8 @@ def x_search(q):
     return [i for i in (tweet(t) for t in T if t.get("created_at") and t.get("tweet_id")) if i["热度"] >= c["最低收藏"] and i["天龄"] <= c["天数"] + 1]
 
 
-def youtube(kv):
-    name, cid = kv; c = CFG["youtube规则"]; R = []
+def youtube(kv, c=None):
+    name, cid = kv; c = c or CFG["youtube规则"]; R = []
     for e in free("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid, "YouTube " + name).split("<entry>")[1:]:
         g = lambda p: (re.search(p, e, re.S) or [None, ""])[1]
         R.append((g("<yt:videoId>(.*?)<"), g("<title>(.*?)<"), int(g(r'views="(\d+)"') or 0), dt.datetime.fromisoformat(g("<published>(.*?)<")).timestamp(), g("<media:description>(.*?)</media:description>")))
@@ -141,16 +142,16 @@ def github_one(q):
                  f"星{r['stargazers_count']}", r["stargazers_count"], None, flat(r["description"], 300)) for r in json.loads(free(u, "GitHub " + q) or "{}").get("items", [])]
 
 
-def rss(kv):
+def rss(kv, days=None, n=12):
     name, url = kv; out = []
     for e in re.split(r"<(?:item|entry)[ >]", free(url, "RSS " + name))[1:40]:
         g = lambda p: re.sub(r"^<!\[CDATA\[|\]\]>$", "", (re.search(p, e, re.S) or [None, ""])[1].strip())
-        d = g(r"<(?:pubDate|published|updated)>(.*?)<"); link = g(r"<link>(.*?)</link>") or g(r'<link[^>]*href="(.*?)"')
+        d = g(r"<(?:pubDate|published|updated)>(.*?)<"); link = g(r"<link>(.*?)</link>") or g(r'<link[^>]*href="(.*?)"'); link = html.unescape(link)
         try: ts = parsedate_to_datetime(d).timestamp() if "," in d else dt.datetime.fromisoformat(d.replace("Z", "+00:00")).timestamp()
         except Exception: continue
-        if age(ts) <= CFG["博客天数"]:
+        if age(ts) <= (days or CFG["博客天数"]):
             out.append(item("web:" + link, "海外", "博客", name, flat(g(r"<title[^>]*>(.*?)</title>"), 140), link, ts, "官方/作者原文", 0, None, flat(g(r"<(?:description|summary)[^>]*>(.*?)</(?:description|summary)>"), 400)))
-    return out[:12]
+    return out[:n]
 
 
 def blog(kv, state):
@@ -160,8 +161,26 @@ def blog(kv, state):
     today = dt.date.today().isoformat(); seen = state.setdefault("博客", {}).setdefault(name, {}); first = not seen
     for n, l in enumerate(L): seen.setdefault(l, today if not first or n < 6 else "")
     recent = (dt.date.today() - dt.timedelta(days=2)).isoformat()          # 首次见到后的三天内都保留，重跑不会丢
-    return [item("web:" + base + l, "海外", "博客", name, l.rsplit("/", 1)[1].replace("-", " "), base + l, NOW, f"{seen[l]} 首次见到（发布日期需打开核对）", 0)
-            for l in L if seen[l] >= recent][:10]
+    out = [item("web:" + base + l, "海外", "博客", name, l.rsplit("/", 1)[1].replace("-", " "), base + l, NOW, f"{seen[l]} 首次见到", 0)
+           for l in L if seen[l] >= recent][:10]
+    for i in out: i.update(发布="日期未知，需打开原文核对", 天龄=None)      # 不能拿抓取时间冒充发布时间
+    return out
+
+
+AI = re.compile(r"\b(AI|A\.I\.|AIs|AGI|artificial intelligence|superintelligence|LLMs?|chatbots?|ChatGPT|OpenAI|Claude|Anthropic|Gemini|GPT\S*)(?!\w)", re.I)
+def extra(a):
+    """按方向补的来源：每个方向用自己的门槛，结果带方向标签；综合类来源只留沾 AI 的。"""
+    way, f, v = a; g = CFG["方向补充"][way]
+    if f is x_user: L = x_user(v, {**CFG["x账号"], **g.get("x规则", {})})
+    elif f is youtube: L = youtube(v, {**CFG["youtube规则"], **g.get("youtube规则", {})})
+    elif f is rss: L = rss(v, g.get("博客天数"), 40)          # 综合媒体先多取，筛掉不沾 AI 的再截断
+    else: L = f(v)
+    if g.get("只留沾AI的"): L = [i for i in L if AI.search(i["标题"] + ("" if i["源"] == "YouTube" else " " + i["正文"]))]
+    if f is rss: L = L[:g.get("每家最多", 12)]
+    for i in L:
+        i["方向"] = way
+        if f is rss and g.get("指标名"): i["指标"] = g["指标名"]
+    return L
 
 
 def douyin(q):
@@ -193,13 +212,17 @@ def fetch():
         + [(youtube, kv) for kv in c["youtube频道"].items()] + [(reddit, q) for q in c["reddit"]["查询"]] + [(hn, q) for q in c["hn"]["词"]] \
         + [(github, c["github"]["查询"])] + [(rss, kv) for kv in c["rss"].items()] + [(lambda kv: blog(kv, state), kv) for kv in c["网页博客"].items()] \
         + [(douyin, q) for q in c["国内"]["抖音低粉榜词"]] + [(xhs, q) for q in c["国内"]["小红书词"]]
+    for way, g in c.get("方向补充", {}).items():
+        jobs += [(extra, (way, f, v)) for f, V in ((x_user, g.get("x账号", [])), (youtube, g.get("youtube频道", {}).items()), (rss, g.get("rss", {}).items()), (reddit, g.get("reddit", []))) for v in V]
     def run(j):
         try: return j[0](j[1])
         except Exception as e: errors.append(f"{getattr(j[0], '__name__', '')} {j[1]}: {type(e).__name__} {str(e)[:80]}"); return []
     with ThreadPoolExecutor(10) as ex: got = [i for L in ex.map(run, jobs) for i in L]
     D = {}
     for i in got:
-        if i["id"] not in D or i["倍数"] is not None: D[i["id"]] = i
+        old = D.get(i["id"], {}); way = i.get("方向") or old.get("方向")
+        if not old or i["倍数"] is not None: D[i["id"]] = i
+        if way: D[i["id"]]["方向"] = way
     slugs = {}                                   # 同一篇文章挂在两个官方域名下时只留一条
     for i in [i for i in D.values() if i["源"] == "博客"]:
         k = i["链接"].rstrip("/").rsplit("/", 1)[-1]
@@ -209,11 +232,11 @@ def fetch():
     order = ["X", "博客", "YouTube", "Reddit", "HN", "GitHub", "抖音", "小红书"]
     items = sorted(D.values(), key=lambda i: (order.index(i["源"]), not i["新"], -i["热度"]))
     out = HERE / "数据" / today; save(out / "候选.json", items); save(sp, state)
-    md = [f"# {today} 候选（{len(items)} 条，TikHub {used['次']} 次，约 {used['美元']:.3f} 美元）"] + (["", "抓取出错：" + "；".join(errors)] if errors else [])
+    md = [f"# {today} 候选（抓取于 {when(NOW)}，热度截至此时；{len(items)} 条，TikHub {used['次']} 次，约 {used['美元']:.3f} 美元）"] + (["", "抓取出错：" + "；".join(errors)] if errors else [])
     for s in order:
         L = [i for i in items if i["源"] == s]; md += ["", f"## {s}（{len(L)}）", ""]
         for i in L:
-            md.append(f"- {'🆕' if i['新'] else ''}[{i['id']}] {i['指标']}{' ×' + str(i['倍数']) if i['倍数'] else ''} | {i['天龄']}天 | {i['作者']} | {i['标题']}" + (f"\n  {i['正文'][:420]}" if i["正文"] and i["正文"][:60] != i["标题"][:60] or len(i["正文"]) > 95 else ""))
+            md.append(f"- {'🆕' if i['新'] else ''}{'【' + i['方向'] + '】' if i.get('方向') else ''}[{i['id']}] {i['指标']}{' ×' + str(i['倍数']) if i['倍数'] else ''} | 发布 {i['发布']} | {i['作者']} | {i['标题']}" + (f"\n  {i['正文'][:420]}" if i["正文"] and i["正文"][:60] != i["标题"][:60] or len(i["正文"]) > 95 else ""))
     (out / "候选.md").write_text("\n".join(md), encoding="utf-8")
     print(md[0]); print({s: sum(i["源"] == s for i in items) for s in order}); print("出错：", errors or "无")
 
@@ -224,8 +247,8 @@ def check(words):
         if k == "dy":
             b = tik("douyin/search/fetch_video_search_v2", {"keyword": w, "cursor": 0, "sort_type": "1", "publish_time": "180", "filter_duration": "0", "content_type": "1", "search_id": "", "backtrace": ""}, True).get("business_data") or []
             A = [(x.get("data") or {}).get("aweme_info") for x in b]
-            return [f"  抖音 赞{a['statistics']['digg_count']} 藏{a['statistics']['collect_count']} {age(a['create_time']):.0f}天 {a['author']['nickname']} | {flat(a['desc'], 60)}\n    https://www.douyin.com/video/{a['aweme_id']}" for a in A if a][:6]
-        return [f"  小红书 {i['指标']} {i['天龄']:.0f}天 {i['作者']} | {i['标题'][:50]}\n    {i['链接']}" for i in sorted(xhs(w, 180), key=lambda i: -i["热度"])[:6]]
+            return [f"  抖音 赞{a['statistics']['digg_count']} 藏{a['statistics']['collect_count']} 发布{when(a['create_time'])[:10]} {a['author']['nickname']} | {flat(a['desc'], 60)}\n    https://www.douyin.com/video/{a['aweme_id']}" for a in A if a][:6]
+        return [f"  小红书 {i['指标']} 发布{i['发布'][:10]} {i['作者']} | {i['标题'][:50]}\n    {i['链接']}" for i in sorted(xhs(w, 180), key=lambda i: -i["热度"])[:6]]
     J = [(k, w) for w in words for k in ("dy", "xhs")]
     with ThreadPoolExecutor(6) as ex:
         for (k, w), L in zip(J, ex.map(one, J)):
@@ -272,7 +295,7 @@ def find(words):
     D = {i["id"]: i for i, w in R if near(i, w)}; print(f"搜到 {len({i['id'] for i, _ in R})} 条，滤掉跑题的后剩 {len(D)} 条")
     for s in ("X", "Reddit", "HN"):
         L = sorted((i for i in D.values() if i["源"] == s), key=lambda i: -i["热度"])[:15]; print(f"## {s}（{len(L)}）")
-        for i in L: print(f"- [{i['id']}] {i['指标']} | {i['天龄']:.0f}天 | {i['作者']} | {i['标题']}\n  {i['链接']}\n  {i['正文'][:300]}")
+        for i in L: print(f"- [{i['id']}] {i['指标']} | 发布 {i['发布']} | {i['作者']} | {i['标题']}\n  {i['链接']}\n  {i['正文'][:300]}")
 
 
 if __name__ == "__main__":
