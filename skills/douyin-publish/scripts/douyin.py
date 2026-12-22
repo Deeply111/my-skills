@@ -17,6 +17,7 @@ HISTORY = HOME / "history.json"
 UPLOAD = "https://creator.douyin.com/creator-micro/content/upload"
 MANAGE = "https://creator.douyin.com/creator-micro/content/manage"
 DECL = ["内容由AI生成", "内容为个人观点或见解", "内容为转载信息", "内容含营销推广信息", "虚构演绎，仅供娱乐", "无需添加自主声明"]
+FIXED_TAGS = ["AI新星计划"]                      # 用户要求每条都带；任务单里漏写会自动补上
 VIS = ["公开", "好友可见", "仅自己可见"]
 DLG = "[role=dialog]:visible, .semi-modal-content:visible"
 
@@ -32,6 +33,7 @@ def load(path):
         if j.get(k):
             p = Path(j[k]); j[k] = str((p if p.is_absolute() else base / p).resolve())
     j.setdefault("tags", []); j["tags"] = [t.lstrip("#").strip() for t in j["tags"]]
+    j["tags"] += [t for t in FIXED_TAGS if t not in j["tags"]]
     j.setdefault("desc", ""); j.setdefault("chapters", []); j.setdefault("visibility", "仅自己可见")
     j["_dir"] = base
     return j
