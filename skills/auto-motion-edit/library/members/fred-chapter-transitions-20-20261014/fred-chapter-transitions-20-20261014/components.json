@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "collectionId": "fred-chapter-transitions-20-20261014",
+  "components": [
+    {
+      "referenceId": "fred-chapter-transitions-20-t12k",
+      "label": "T12k",
+      "compositionId": "T12k-FlipClock",
+      "title": "翻页序号：黑卡数字翻到下一章",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12l",
+      "label": "T12l",
+      "compositionId": "T12l-IrisBadge",
+      "title": "黑圆扩散：黑圆接管画面，序号落定后领出章节名",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12m",
+      "label": "T12m",
+      "compositionId": "T12m-CubeTurn",
+      "title": "方块翻转：上一章翻面成本章",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12n",
+      "label": "T12n",
+      "compositionId": "T12n-DeckPull",
+      "title": "卡叠抽走：顶卡飞走露出本章",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12o",
+      "label": "T12o",
+      "compositionId": "T12o-ZoomThrough",
+      "title": "穿过序号：镜头钻进数字进入本章",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12p",
+      "label": "T12p",
+      "compositionId": "T12p-Blinds",
+      "title": "百叶黑条：横条依次拼满再拉开",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12q",
+      "label": "T12q",
+      "compositionId": "T12q-Decode",
+      "title": "解码定格：乱跳的字逐个锁定成章节名",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12r",
+      "label": "T12r",
+      "compositionId": "T12r-PillCarousel",
+      "title": "胶囊轮播：章节横向滑到正中放大",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12s",
+      "label": "T12s",
+      "compositionId": "T12s-MergeHalves",
+      "title": "左右合拢：序号和标题从两侧撞成一枚胶囊",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t12t",
+      "label": "T12t",
+      "compositionId": "T12t-SplitScreen",
+      "title": "黑白分屏：左黑序号右白标题",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.0,
+      "allowedRoles": [
+        "chapter-transition"
+      ],
+      "approvalScope": "Fred认可章节动画入库。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20h",
+      "label": "T20h",
+      "compositionId": "T20h-WindowStack",
+      "title": "窗口连弹：一串真实窗口叠起，主角留下",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 4.0,
+      "allowedRoles": [
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为开场一般，本次仅按内容过渡用途收录，不作为默认开场推荐。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20i",
+      "label": "T20i",
+      "compositionId": "T20i-PullBack",
+      "title": "细节拉远：从一个吸睛局部拉到全貌",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 4.0,
+      "allowedRoles": [
+        "opening",
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为本条开场还可以，收录开场及内容交接用途。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20j",
+      "label": "T20j",
+      "compositionId": "T20j-KineticWords",
+      "title": "黑底快切：三个词连续砸出，合成一句",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.6,
+      "allowedRoles": [
+        "opening",
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为本条开场还可以，收录开场及内容交接用途。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20k",
+      "label": "T20k",
+      "compositionId": "T20k-ScreenRise",
+      "title": "屏幕立起：平躺的画面翻起立正",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 4.0,
+      "allowedRoles": [
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为开场一般，本次仅按内容过渡用途收录，不作为默认开场推荐。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20l",
+      "label": "T20l",
+      "compositionId": "T20l-Coverflow",
+      "title": "卡片快扫：作品卡横扫后停在主卡",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 4.0,
+      "allowedRoles": [
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为开场一般，本次仅按内容过渡用途收录，不作为默认开场推荐。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20m",
+      "label": "T20m",
+      "compositionId": "T20m-PillToWindow",
+      "title": "胶囊变窗：钩子胶囊撑开成播放窗口",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 4.0,
+      "allowedRoles": [
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为开场一般，本次仅按内容过渡用途收录，不作为默认开场推荐。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20n",
+      "label": "T20n",
+      "compositionId": "T20n-AvatarAsk",
+      "title": "头像发问：Fred 冒出来抛出问题",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 4.0,
+      "allowedRoles": [
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为开场一般，本次仅按内容过渡用途收录，不作为默认开场推荐。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20o",
+      "label": "T20o",
+      "compositionId": "T20o-StatSlam",
+      "title": "数字狂跳：一个大数字跳到目标再让位",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 3.6,
+      "allowedRoles": [
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为开场一般，本次仅按内容过渡用途收录，不作为默认开场推荐。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20p",
+      "label": "T20p",
+      "compositionId": "T20p-TileFlip",
+      "title": "方块翻出：黑色方阵逐块翻成一张画面",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 4.0,
+      "allowedRoles": [
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为开场一般，本次仅按内容过渡用途收录，不作为默认开场推荐。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    },
+    {
+      "referenceId": "fred-chapter-transitions-20-t20q",
+      "label": "T20q",
+      "compositionId": "T20q-TextMask",
+      "title": "大字透画：标题字里透出画面再展开",
+      "defaultReuse": true,
+      "fps": 60,
+      "durationSeconds": 4.0,
+      "allowedRoles": [
+        "content-transition"
+      ],
+      "approvalScope": "Fred认为开场一般，本次仅按内容过渡用途收录，不作为默认开场推荐。 仅绑定本次准确样片；替换内容后仍检查容量、阅读与交接。"
+    }
+  ]
+}
