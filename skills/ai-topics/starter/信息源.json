@@ -1,49 +1,221 @@
 {
-  "说明": "改名单只改这个文件。海外为主，国内只作补充。门槛先跑几天再调。",
-  "单次调用上限": 90,
-  "x账号": {
-    "官方": ["ClaudeDevs", "claudeai", "AnthropicAI", "OpenAIDevs", "OpenAI"],
-    "一线开发者": ["bcherny", "trq212", "alexalbert__", "thsottiaux", "karpathy", "simonw", "steipete", "mattpocockuk"],
-    "实操和观点": ["emollick", "AndrewYNg", "gregisenberg", "petergyang", "clairevo", "rileybrown", "omarsar0", "danshipper", "lennysan", "swyx"],
-    "天数": 10, "最低收藏": 800, "或倍数": 3, "倍数时最低收藏": 300
+ "说明": "改名单只改这个文件。海外为主，国内只作补充。门槛先跑几天再调。",
+ "单次调用上限": 90,
+ "x账号": {
+  "官方": [
+   "ClaudeDevs",
+   "claudeai",
+   "AnthropicAI",
+   "OpenAIDevs",
+   "OpenAI"
+  ],
+  "一线开发者": [
+   "bcherny",
+   "trq212",
+   "alexalbert__",
+   "thsottiaux",
+   "karpathy",
+   "simonw",
+   "steipete",
+   "mattpocockuk"
+  ],
+  "实操和观点": [
+   "emollick",
+   "AndrewYNg",
+   "gregisenberg",
+   "petergyang",
+   "clairevo",
+   "rileybrown",
+   "omarsar0",
+   "danshipper",
+   "lennysan",
+   "swyx",
+   "nickbaumann_"
+  ],
+  "天数": 10,
+  "最低收藏": 800,
+  "或倍数": 3,
+  "倍数时最低收藏": 300
+ },
+ "x搜索": {
+  "词": [
+   "(claude OR chatgpt OR codex) (prompt OR prompting) min_faves:800 lang:en",
+   "(claude OR chatgpt OR codex OR gemini) (workflow OR \"how to\" OR \"how I\") min_faves:800 lang:en",
+   "(\"AI agent\" OR \"AI agents\" OR skills) (guide OR lessons OR mistakes OR tips) min_faves:800 lang:en"
+  ],
+  "天数": 7,
+  "最低收藏": 1500
+ },
+ "youtube频道": {
+  "claude": "UCV03SRZXJEz-hchIAogeJOg",
+  "OpenAI": "UCXZCJLdBC09xxGZ6gcdrc6A",
+  "indydevdan": "UC_x36zCEGilGpB1m-V4gmjg",
+  "ColeMedin": "UCMwVTLZIRRUyyVrkjDpn4pA",
+  "nateherk": "UC2ojq-nuP8ceeHqiroeKhBA",
+  "matthew_berman": "UCawZsQWqfGSbCI5yjkdVkTA",
+  "aiexplained": "UCNJ1Ymd5yFuUPtn21xtRbbw",
+  "GregIsenberg": "UCPjNBjflYl0-HQtUvOx0Ibw",
+  "howiaipodcast": "UCRYY7IEbkHLH_ScJCu9eWDQ",
+  "EveryInc": "UCjIMtrzxYc0lblGhmOgC_CA",
+  "JeffSu": "UCwAnu01qlnVg1Ai2AbtTMaA",
+  "TinaHuang": "UC2UXDak6o7rBm23k3Vv5dww",
+  "mreflow": "UChpleBmo18P08aKCIgti38g",
+  "DavidOndrej": "UCPGrgwfbkjTIgPoOh2q1BAg",
+  "aiDotEngineer": "UCLKPca3kwwd-B59HNr-_lvA",
+  "PeterYang": "UCnpBg7yqNauHtlNSpOl5-cg",
+  "AILABS": "UCelfWQr9sXVMTvBzviPGlFw",
+  "RoboNuggets": "UCgscS8mBsQZ5sFRkJIFWD7Q",
+  "KevinStratvert": "UCfJT_eYDTmDE-ovKaxVE1ig",
+  "GraceLeung": "UCrB7UFnkosBjAhOg3a9NdWw",
+  "Futurepedia": "UC_RovKmk0OCbuZjA8f08opw",
+  "rileybrown": "UCMcoud_ZW7cfxeIugBflSBw",
+  "NateBJones": "UC0C-17n9iuUQPylguM1d-lQ"
+ },
+ "youtube规则": {
+  "天数": 14,
+  "最低倍数": 1.3,
+  "最低播放": 15000
+ },
+ "reddit": {
+  "查询": [
+   "subreddit:ClaudeAI",
+   "subreddit:ClaudeAI workflow",
+   "subreddit:ClaudeCode",
+   "subreddit:ChatGPT prompt",
+   "subreddit:PromptEngineering",
+   "subreddit:codex",
+   "subreddit:ChatGPTPro"
+  ],
+  "最低分": 150
+ },
+ "hn": {
+  "词": [
+   "claude",
+   "codex",
+   "prompt",
+   "AI agent",
+   "LLM"
+  ],
+  "天数": 7,
+  "最低分": 120
+ },
+ "github": {
+  "查询": [
+   "claude skill",
+   "codex skill",
+   "ai agent workflow"
+  ],
+  "天数": 21,
+  "最低星": 150
+ },
+ "rss": {
+  "OpenAI": "https://openai.com/news/rss.xml",
+  "Simon Willison": "https://simonwillison.net/atom/everything/",
+  "Google AI": "https://blog.google/technology/ai/rss/",
+  "One Useful Thing": "https://www.oneusefulthing.org/feed",
+  "Lenny": "https://www.lennysnewsletter.com/feed",
+  "Ben's Bites": "https://www.bensbites.com/feed"
+ },
+ "网页博客": {
+  "Claude 博客": "https://claude.com/blog",
+  "Claude Dev": "https://claude.dev/blog/",
+  "Anthropic 工程": "https://www.anthropic.com/engineering"
+ },
+ "博客天数": 10,
+ "国内": {
+  "抖音低粉榜词": [
+   "Codex",
+   "Claude",
+   "豆包",
+   "Skill",
+   "AI教程",
+   "AI工具",
+   "提示词",
+   "GPT"
+  ],
+  "小红书词": [
+   "提示词",
+   "Claude",
+   "AI工作流"
+  ],
+  "最高粉丝": 50000,
+  "最低点赞": 10000,
+  "最低倍数": 3,
+  "天数": 14,
+  "小红书最低收藏": 300,
+  "屏蔽": [
+   "漫剧",
+   "短剧",
+   "霸总",
+   "cos",
+   "MV",
+   "即梦",
+   "梦女",
+   "坦克动荡",
+   "星座",
+   "桌宠",
+   "立绘",
+   "oc动画",
+   "微短片",
+   "短片"
+  ]
+ },
+ "方向补充": {
+  "人文哲学": {
+   "说明": "只收有分量的人和刊物，2026-12-23 逐个核实过在更新",
+   "只留沾AI的": true,
+   "x账号": [
+    "AmandaAskell",
+    "DarioAmodei",
+    "demishassabis",
+    "dwarkesh_sp",
+    "fchollet",
+    "paulg"
+   ],
+   "x规则": {
+    "天数": 14,
+    "最低收藏": 500,
+    "倍数时最低收藏": 300
+   },
+   "youtube频道": {
+    "Anthropic": "UCrDwWp7EBBv4NwvScIpBDOA",
+    "DwarkeshPatel": "UCXl4i9dYBrFOabk0xGmbkRA",
+    "lexfridman": "UCSHZKyawb77ixDdsGog4iWA",
+    "EzraKleinShow": "UCnxuOd8obvLLtf5_-YKFbiQ",
+    "bigthink": "UCvQECJukTDE2i6aCoMnS-Vg",
+    "TED": "UCAuUUnT6oDeKwE6v1NGQxug"
+   },
+   "youtube规则": {
+    "天数": 21,
+    "最低播放": 30000,
+    "最低倍数": 0
+   },
+   "rss": {
+    "哲学教授 Schwitzgebel": "https://schwitzsplinters.blogspot.com/feeds/posts/default?alt=rss",
+    "Erik Hoel": "https://www.theintrinsicperspective.com/feed",
+    "Nicholas Carr": "https://www.newcartographies.com/feed",
+    "Cal Newport": "https://calnewport.com/feed/",
+    "Cosmos Institute": "https://blog.cosmos-institute.org/feed",
+    "Noema": "https://www.noemamag.com/feed/",
+    "Aeon": "https://aeon.co/feed.rss",
+    "New Atlantis": "https://www.thenewatlantis.com/feed"
+   },
+   "博客天数": 35
   },
-  "x搜索": {
-    "词": [
-      "(claude OR chatgpt OR codex) (prompt OR prompting) min_faves:800 lang:en",
-      "(claude OR chatgpt OR codex OR gemini) (workflow OR \"how to\" OR \"how I\") min_faves:800 lang:en",
-      "(\"AI agent\" OR \"AI agents\" OR skills) (guide OR lessons OR mistakes OR tips) min_faves:800 lang:en"
-    ],
-    "天数": 7, "最低收藏": 1500
-  },
-  "youtube频道": {
-    "claude": "UCV03SRZXJEz-hchIAogeJOg", "OpenAI": "UCXZCJLdBC09xxGZ6gcdrc6A",
-    "indydevdan": "UC_x36zCEGilGpB1m-V4gmjg", "ColeMedin": "UCMwVTLZIRRUyyVrkjDpn4pA",
-    "nateherk": "UC2ojq-nuP8ceeHqiroeKhBA", "matthew_berman": "UCawZsQWqfGSbCI5yjkdVkTA",
-    "aiexplained": "UCNJ1Ymd5yFuUPtn21xtRbbw", "GregIsenberg": "UCPjNBjflYl0-HQtUvOx0Ibw",
-    "howiaipodcast": "UCRYY7IEbkHLH_ScJCu9eWDQ", "EveryInc": "UCjIMtrzxYc0lblGhmOgC_CA",
-    "JeffSu": "UCwAnu01qlnVg1Ai2AbtTMaA", "TinaHuang": "UC2UXDak6o7rBm23k3Vv5dww",
-    "mreflow": "UChpleBmo18P08aKCIgti38g", "DavidOndrej": "UCPGrgwfbkjTIgPoOh2q1BAg",
-    "aiDotEngineer": "UCLKPca3kwwd-B59HNr-_lvA", "PeterYang": "UCnpBg7yqNauHtlNSpOl5-cg",
-    "AILABS": "UCelfWQr9sXVMTvBzviPGlFw", "RoboNuggets": "UCgscS8mBsQZ5sFRkJIFWD7Q"
-  },
-  "youtube规则": {"天数": 14, "最低倍数": 1.3, "最低播放": 15000},
-  "reddit": {
-    "查询": ["subreddit:ClaudeAI", "subreddit:ClaudeCode", "subreddit:ChatGPT prompt", "subreddit:PromptEngineering", "subreddit:codex", "subreddit:ChatGPTPro"],
-    "最低分": 150
-  },
-  "hn": {"词": ["claude", "codex", "prompt", "AI agent", "LLM"], "天数": 7, "最低分": 120},
-  "github": {"查询": ["claude skill", "codex skill", "ai agent workflow"], "天数": 21, "最低星": 150},
-  "rss": {
-    "OpenAI": "https://openai.com/news/rss.xml", "Simon Willison": "https://simonwillison.net/atom/everything/",
-    "Google AI": "https://blog.google/technology/ai/rss/", "One Useful Thing": "https://www.oneusefulthing.org/feed",
-    "Lenny": "https://www.lennysnewsletter.com/feed"
-  },
-  "网页博客": {"Claude 博客": "https://claude.com/blog", "Claude Dev": "https://claude.dev/blog/", "Anthropic 工程": "https://www.anthropic.com/engineering"},
-  "博客天数": 10,
-  "国内": {
-    "抖音低粉榜词": ["Codex", "Claude", "豆包", "Skill", "AI教程", "AI工具", "提示词", "GPT"],
-    "小红书词": ["提示词", "Claude", "AI工作流"],
-    "最高粉丝": 50000, "最低点赞": 10000, "最低倍数": 3, "天数": 14, "小红书最低收藏": 300,
-    "屏蔽": ["漫剧", "短剧", "霸总", "cos", "MV", "即梦", "梦女", "坦克动荡", "星座", "桌宠", "立绘", "oc动画", "微短片", "短片"]
+  "重磅新闻": {
+   "说明": "都是媒体，逐个试过能抓。Techmeme 是汇总，正文里带原报道链接",
+   "只留沾AI的": true,
+   "rss": {
+    "The Verge": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "BBC 科技": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "纽约时报科技": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
+    "CNBC 科技": "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+    "Techmeme": "https://www.techmeme.com/feed.xml",
+    "The Decoder": "https://the-decoder.com/feed/"
+   },
+   "博客天数": 7,
+   "每家最多": 20,
+   "指标名": "媒体报道"
   }
+ }
 }
